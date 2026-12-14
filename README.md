@@ -2,6 +2,11 @@
 
 Нативный C++/Win32 проект (MSVC, CMake), без Qt и без MinGW/UCRT-библиотек.
 
+Оригинал: <img width="1094" height="797" alt="image" src="https://github.com/user-attachments/assets/4c9b9a7c-6ae3-49bd-bea9-9a9a992e3346" />
+
+Реализация: <img width="1094" height="797" alt="image" src="https://github.com/user-attachments/assets/f121d9d6-e678-4207-931e-9d5198dcc862" />
+(на данный момент не поддерживается переход по директориям)
+
 ## Сборка
 
 > Проект сейчас не расчитан на "скопировал, скомпилировал, запустил". Релизов пока не будет 
