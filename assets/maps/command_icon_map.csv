@@ -1,0 +1,622 @@
+command,command_id,description,icon_index,icon_resource_id,section,parameterized,source_line
+cm_SrcComments,300,Source: Show comments,21,22,Source,0,2
+cm_SrcShort,301,Source: Only file names,3,4,Source,0,3
+cm_SrcLong,302,Source: All file details,4,5,Source,0,4
+cm_SrcTree,303,Source: Directory tree,2,3,Source,0,5
+cm_SrcQuickView,304,Source: Quick view panel,22,23,Source,0,6
+cm_SrcQuickInternalOnly,306,"Source: Quick view, no plugins",22,23,Source,0,7
+cm_SrcHideQuickView,307,Source: Quick view panel off,22,23,Source,0,8
+cm_SrcExecs,311,Source: Only programs,12,13,Source,0,9
+cm_SrcAllFiles,312,Source: All files,13,14,Source,0,10
+cm_SrcUserSpec,313,Source: Last selected,24,25,Source,0,11
+cm_SrcUserDef,314,Source: Select user type,25,26,Source,0,12
+cm_SrcByName,321,Source: Sort by name,5,6,Source,0,13
+cm_SrcByExt,322,Source: Sort by extension,6,7,Source,0,14
+cm_SrcBySize,323,Source: Sort by size,8,9,Source,0,15
+cm_SrcByDateTime,324,Source: Sort by date,7,8,Source,0,16
+cm_SrcUnsorted,325,Source: Unsorted,9,10,Source,0,17
+cm_SrcNegOrder,330,Source: Reversed order,10,11,Source,0,18
+cm_SrcOpenDrives,331,Source: Open drive list,,,Source,0,19
+cm_SrcThumbs,269,Source: Thumbnail view,26,27,Source,0,20
+cm_SrcCustomViewMenu,270,Source: Custom view menu,52,53,Source,0,21
+cm_SrcPathFocus,332,Source: Put focus on path,,,Source,0,22
+cm_SrcViewModeList,333,Source: View mode menu,52,53,Source,0,23
+cm_LeftComments,100,Left: Show comments,21,22,Left,0,26
+cm_LeftShort,101,Left: Only file names,3,4,Left,0,27
+cm_LeftLong,102,Left: All file details,4,5,Left,0,28
+cm_LeftTree,103,Left: Directory tree,2,3,Left,0,29
+cm_LeftQuickView,104,Left: Quick view panel,22,23,Left,0,30
+cm_LeftQuickInternalOnly,106,"Left: Quick view, no plugins",22,23,Left,0,31
+cm_LeftHideQuickView,107,Left: Quick view panel off,22,23,Left,0,32
+cm_LeftExecs,111,Left: Only programs,12,13,Left,0,33
+cm_LeftAllFiles,112,Left: All files,13,14,Left,0,34
+cm_LeftUserSpec,113,Left: Last selected,24,25,Left,0,35
+cm_LeftUserDef,114,Left: Select user type,25,26,Left,0,36
+cm_LeftByName,121,Left: Sort by name,5,6,Left,0,37
+cm_LeftByExt,122,Left: Sort by extension,6,7,Left,0,38
+cm_LeftBySize,123,Left: Sort by size,8,9,Left,0,39
+cm_LeftByDateTime,124,Left: Sort by date,7,8,Left,0,40
+cm_LeftUnsorted,125,Left: Unsorted,9,10,Left,0,41
+cm_LeftNegOrder,130,Left: Reversed order,10,11,Left,0,42
+cm_LeftOpenDrives,131,Left: Open drive list,,,Left,0,43
+cm_LeftPathFocus,132,Left: Put focus on path,,,Left,0,44
+cm_LeftDirBranch,2034,Left: Branch view,50,51,Left,0,45
+cm_LeftDirBranchSel,2047,"Left: Branch view, only selected",50,51,Left,0,46
+cm_LeftThumbs,69,Left: Thumbnail view,26,27,Left,0,47
+cm_LeftCustomViewMenu,70,Left: Custom view menu,52,53,Left,0,48
+cm_LeftViewModeList,133,Left: View mode menu,52,53,Left,0,49
+cm_RightComments,200,Right: Show comments,21,22,Right,0,52
+cm_RightShort,201,Right: Only file names,3,4,Right,0,53
+cm_RightLong,202,Right: All file details,4,5,Right,0,54
+cm_RightTree,203,Right: Directory tree,2,3,Right,0,55
+cm_RightQuickView,204,Right: Quick view panel,22,23,Right,0,56
+cm_RightQuickInternalOnly,206,"Right: Quick view, no plugins",22,23,Right,0,57
+cm_RightHideQuickView,207,Right: Quick view panel off,22,23,Right,0,58
+cm_RightExecs,211,Right: Only programs,12,13,Right,0,59
+cm_RightAllFiles,212,Right: All files,13,14,Right,0,60
+cm_RightUserSpec,213,Right: Last selected,24,25,Right,0,61
+cm_RightUserDef,214,Right: Select user type,25,26,Right,0,62
+cm_RightByName,221,Right: Sort by name,5,6,Right,0,63
+cm_RightByExt,222,Right: Sort by extension,6,7,Right,0,64
+cm_RightBySize,223,Right: Sort by size,8,9,Right,0,65
+cm_RightByDateTime,224,Right: Sort by date,7,8,Right,0,66
+cm_RightUnsorted,225,Right: Unsorted,9,10,Right,0,67
+cm_RightNegOrder,230,Right: Reversed order,10,11,Right,0,68
+cm_RightOpenDrives,231,Right: Open drive list,,,Right,0,69
+cm_RightPathFocus,232,Right: Put focus on path,,,Right,0,70
+cm_RightDirBranch,2035,Right: Branch view,50,51,Right,0,71
+cm_RightDirBranchSel,2048,"Right: Branch view, only selected",50,51,Right,0,72
+cm_RightThumbs,169,Right: Thumbnail view,26,27,Right,0,73
+cm_RightCustomViewMenu,170,Right: Custom view menu,52,53,Right,0,74
+cm_RightViewModeList,233,Right: View mode menu,52,53,Right,0,75
+cm_List,903,View with Lister,27,28,File Operations,0,78
+cm_ListInternalOnly,1006,"Lister without plugins/multimedia, single file",27,28,File Operations,0,79
+cm_ListInternalMulti,2933,"Lister without plugins/multimedia, selected",27,28,File Operations,0,80
+cm_ListOnly,2934,"Lister with plugins/multimedia, single file",27,28,File Operations,0,81
+cm_ListMulti,2935,"Lister with plugins/multimedia, selected",27,28,File Operations,0,82
+cm_ListExternal,3026,Use external file viewer,,,File Operations,0,83
+cm_Edit,904,Edit (Notepad),28,29,File Operations,0,84
+cm_EditNewFile,2931,Create+Open new text file,28,29,File Operations,0,85
+cm_EditFileMenu,2943,Show 'New' menu from context menu,,,File Operations,0,86
+cm_EditExistingFile,2932,Edit file under cursor (Shift ignored),28,29,File Operations,0,87
+cm_Copy,905,Copy files,62,63,File Operations,0,88
+cm_CopySamePanel,3100,Copy within panel,62,63,File Operations,0,89
+cm_CopyOtherPanel,3101,Copy to other,62,63,File Operations,0,90
+cm_RenMov,906,Rename/Move files,63,64,File Operations,0,91
+cm_MkDir,907,Make directory,29,30,File Operations,0,92
+cm_MkDirOther,911,Make directory in target panel,29,30,File Operations,0,93
+cm_Delete,908,Delete files,64,65,File Operations,0,94
+cm_TestArchive,518,Test selected archives,60,61,File Operations,0,95
+cm_PackFiles,508,Pack files,30,31,File Operations,0,96
+cm_CopyToArchive,2955,Pack files (copy),,,File Operations,0,97
+cm_MoveToArchive,2956,Pack files (move),,,File Operations,0,98
+cm_UnpackFiles,509,Unpack all,31,32,File Operations,0,99
+cm_RenameOnly,1002,Rename (Shift+F6),32,33,File Operations,0,100
+cm_RenameSingleFile,1007,Rename file under cursor,32,33,File Operations,0,101
+cm_MoveOnly,1005,Move (F6),63,64,File Operations,0,102
+cm_Properties,1003,Properties dialog,,,File Operations,0,103
+cm_ModernShare,1008,Windows 10 modern share dialog,,,File Operations,0,104
+cm_CreateShortcut,1004,Create a shortcut,65,66,File Operations,0,105
+cm_Return,1001,Simulate: Return pressed,,,File Operations,0,106
+cm_OpenAsUser,2800,Open program under cursor as different user,,,File Operations,0,107
+cm_Split,560,Split file into pieces,68,69,File Operations,0,108
+cm_Combine,561,Combine partial files,69,70,File Operations,0,109
+cm_Encode,562,Encode MIME/UUE/XXE,66,67,File Operations,0,110
+cm_Decode,563,Decode MIME/UUE/XXE/BinHex,67,68,File Operations,0,111
+cm_CRCcreate,564,Create CRC checksums,,,File Operations,0,112
+cm_CRCcheck,565,Verify CRC checksums,61,62,File Operations,0,113
+cm_SetAttrib,502,Change attributes,33,34,File Operations,0,114
+cm_Config,490,Conf: Layout (first page),34,35,Configuration,0,117
+cm_LayoutConfig,476,Conf: Layout,34,35,Configuration,0,118
+cm_DisplayConfig,486,Conf: Display,34,35,Configuration,0,119
+cm_IconConfig,477,Conf: Icons,34,35,Configuration,0,120
+cm_FontConfig,492,Conf: Font,34,35,Configuration,0,121
+cm_ColorConfig,494,Conf: Colors,34,35,Configuration,0,122
+cm_ConfTabChange,497,Conf: Tabstops/Data formats,34,35,Configuration,0,123
+cm_DirTabsConfig,488,Conf: Folder tabs,34,35,Configuration,0,124
+cm_CustomColumnConfig,483,Conf: Custom columns,56,57,Configuration,0,125
+cm_CustomColumnDlg,2920,Change current custom columns,56,57,Configuration,0,126
+cm_ConfigViewModes,2939,Conf: View Modes,34,35,Configuration,0,127
+cm_ConfigViewModeSwitch,2940,Conf: Auto-switch view modes,34,35,Configuration,0,128
+cm_LanguageConfig,499,Conf: Language,34,35,Configuration,0,129
+cm_Config2,516,Conf: Operation,34,35,Configuration,0,130
+cm_EditConfig,496,Conf: Viewer/Editor,34,35,Configuration,0,131
+cm_ConfigLister,3036,Conf: Lister,34,35,Configuration,0,132
+cm_CopyConfig,487,Conf: Copy/Delete,34,35,Configuration,0,133
+cm_RefreshConfig,478,Conf: Refresh file lists,34,35,Configuration,0,134
+cm_QuickSearchConfig,479,Conf: Quick Search,34,35,Configuration,0,135
+cm_FtpConfig,489,Conf: FTP options,34,35,Configuration,0,136
+cm_PluginsConfig,484,Conf: Plugins,34,35,Configuration,0,137
+cm_ThumbnailsConfig,482,Conf: Thumbnails,34,35,Configuration,0,138
+cm_LogConfig,481,Conf: Log file,34,35,Configuration,0,139
+cm_IgnoreConfig,480,Conf: Ignore list,34,35,Configuration,0,140
+cm_HistoryConfig,475,Conf: History,34,35,Configuration,0,141
+cm_PackerConfig,491,Conf: Packer,34,35,Configuration,0,142
+cm_ZipPackerConfig,485,Conf: ZIP packer,34,35,Configuration,0,143
+cm_7ZipPackerConfig,474,Conf: 7-ZIP packer,34,35,Configuration,0,144
+cm_Confirmation,495,"Conf: Misc, Confirmation",34,35,Configuration,0,145
+cm_ConfigSavePos,493,Conf: Save position,,,Configuration,0,146
+cm_ButtonConfig,498,Conf: Button bar,14,15,Configuration,0,147
+cm_ButtonConfig2,583,Conf: Button bar 2 (vertical),14,15,Configuration,0,148
+cm_ConfigSaveSettings,580,Save current paths etc.,,,Configuration,0,149
+cm_ConfigChangeIniFiles,581,Open ini files in notepad,28,29,Configuration,0,150
+cm_ConfigSaveDirHistory,582,Save directory history,,,Configuration,0,151
+cm_ChangeStartMenu,700,Change Start menu,34,35,Configuration,0,152
+cm_NetConnect,512,Network connections,53,54,Network,0,155
+cm_NetDisconnect,513,Disconnect network drives,54,55,Network,0,156
+cm_NetShareDir,514,Share directory,,,Network,0,157
+cm_NetUnshareDir,515,Unshare directory,,,Network,0,158
+cm_AdministerServer,2204,Connect to admin share to open \\server\c$ etc.,,,Network,0,159
+cm_ShowFileUser,2203,Which remote user has opened a local file,,,Network,0,160
+cm_GetFileSpace,503,Calculate space,,,Misc,0,163
+cm_VolumeId,505,Volume label,,,Misc,0,164
+cm_VersionInfo,510,Version information,,,Misc,0,165
+cm_ExecuteDOS,511,Open command prompt window,,,Misc,0,166
+cm_CompareDirs,533,Compare dirs,35,36,Misc,0,167
+cm_CompareDirsWithSubdirs,536,Also mark subdirs not present in other dir,35,36,Misc,0,168
+cm_ContextMenu,2500,Show context menu,,,Misc,0,169
+cm_DriveContextMenu,3020,Show drive context menu,,,Misc,0,170
+cm_ContextMenuInternal,2927,Show context menu for internal associations,,,Misc,0,171
+cm_ContextMenuInternalCursor,2928,Internal context menu for file under cursor,,,Misc,0,172
+cm_ShowRemoteMenu,2930,Context menu for Media Center remote control Play/Pause,,,Misc,0,173
+cm_SyncChangeDir,2600,Synchronous directory changing in both windows,75,76,Misc,0,174
+cm_EditComment,2700,Edit file comment,,,Misc,0,175
+cm_FocusLeft,4001,Focus on left file list,,,Misc,0,176
+cm_FocusRight,4002,Focus on right file list,,,Misc,0,177
+cm_FocusSrc,4005,Focus on source file list,,,Misc,0,178
+cm_FocusTrg,4006,Focus on target file list,,,Misc,0,179
+cm_FocusCmdLine,4003,Focus on command line,,,Misc,0,180
+cm_FocusButtonBar,4004,Focus on button bar,,,Misc,0,181
+cm_FocusLeftTree,4007,Focus on left separate tree,,,Misc,0,182
+cm_FocusRightTree,4008,Focus on right separate tree,,,Misc,0,183
+cm_FocusSrcTree,4009,Focus on source separate tree,,,Misc,0,184
+cm_FocusTrgTree,4010,Focus on target separate tree,,,Misc,0,185
+cm_FocusMainMenu,4011,Focus on main menu,,,Misc,0,186
+cm_FocusButtonBarVertical,4012,Focus on vertical button bar,,,Misc,0,187
+cm_CountDirContent,2014,Calculate space occupied by subdirs in current dir,36,37,Misc,0,188
+cm_UnloadPlugins,2913,Unload all plugins,,,Misc,0,189
+cm_DirMatch,534,Mark newer,35,36,Misc,0,190
+cm_Exchange,531,Swap panels,37,38,Misc,0,191
+cm_MatchSrc,532,target=Source,86,87,Misc,0,192
+cm_ReloadSelThumbs,2918,Re-load selected thumbnails,,,Misc,0,193
+cm_ReloadBarIcons,2945,Force reload icons in button bars and main menu,,,Misc,0,194
+cm_ReloadFileIcons,2958,Re-load all file list icons and overlays,,,Misc,0,195
+cm_DirectCableConnect,2300,Connect to other PC by cable,,,Parallel Port,0,198
+cm_NTinstallDriver,2301,Install parallel port driver on Windows NT..11,,,Parallel Port,0,199
+cm_NTremoveDriver,2302,Remove parallel port driver on Windows NT..11,,,Parallel Port,0,200
+cm_PrintDir,2027,Print current directory (with preview),38,39,Print,0,203
+cm_PrintDirSub,2028,Print dir with subdirs,38,39,Print,0,204
+cm_PrintFile,504,Print file,38,39,Print,0,205
+cm_SpreadSelection,521,Select group,39,40,Mark,0,208
+cm_SpreadSelectionCurrentExt,546,"Select group, pre-load extension under cursor",39,40,Mark,0,209
+cm_SelectBoth,3311,Select group: files+folders,72,73,Mark,0,210
+cm_SelectFiles,3312,Select group: just files,70,71,Mark,0,211
+cm_SelectFolders,3313,Select group: just folders,71,72,Mark,0,212
+cm_ShrinkSelection,522,Unselect group,40,41,Mark,0,213
+cm_ShrinkSelectionCurrentExt,547,"Unselect group, pre-load extension under cursor",40,41,Mark,0,214
+cm_ClearFiles,3314,Unselect group: just files,40,41,Mark,0,215
+cm_ClearFolders,3315,Unselect group: just folders,40,41,Mark,0,216
+cm_ClearSelCfg,3316,"Unselect group (files or both, as configured)",40,41,Mark,0,217
+cm_SelectAll,523,"Select all (files or both, as configured)",44,45,Mark,0,218
+cm_SelectAllBoth,3301,Select both files+folders,44,45,Mark,0,219
+cm_SelectAllFiles,3302,Select all files,44,45,Mark,0,220
+cm_SelectAllFolders,3303,Select all folders,44,45,Mark,0,221
+cm_ClearAll,524,Unselect all (files+folders),,,Mark,0,222
+cm_ClearAllFiles,3304,Unselect all files,,,Mark,0,223
+cm_ClearAllFolders,3305,Unselect all folders,,,Mark,0,224
+cm_ClearAllCfg,3306,"Unselect all (files or both, as configured)",,,Mark,0,225
+cm_ExchangeSelection,525,Invert selection,11,12,Mark,0,226
+cm_ExchangeSelBoth,3321,Invert selection (files+folders),11,12,Mark,0,227
+cm_ExchangeSelFiles,3322,Invert selection (files),11,12,Mark,0,228
+cm_ExchangeSelFolders,3323,Invert selection (folders),11,12,Mark,0,229
+cm_SelectCurrentExtension,527,Select all files with same ext.,41,42,Mark,0,230
+cm_UnselectCurrentExtension,528,Unselect all files with same ext.,,,Mark,0,231
+cm_SelectCurrentName,541,Select all files with same name,44,45,Mark,0,232
+cm_UnselectCurrentName,542,Unselect all files with same name,,,Mark,0,233
+cm_SelectCurrentNameExt,543,Select all files with same name+ext.,44,45,Mark,0,234
+cm_UnselectCurrentNameExt,544,Unselect all files with same name+ext.,,,Mark,0,235
+cm_SelectCurrentPath,537,Select all in same path (for branch view+search),72,73,Mark,0,236
+cm_UnselectCurrentPath,538,Unselect all in same path,,,Mark,0,237
+cm_RestoreSelection,529,Selection before last operation,42,43,Mark,0,238
+cm_SaveSelection,530,Temporarily save selection,43,44,Mark,0,239
+cm_SaveSelectionToFile,2031,Save file selection to file,,,Mark,0,240
+cm_SaveSelectionToFileA,2041,Save file selection to file (ANSI),,,Mark,0,241
+cm_SaveSelectionToFileW,2042,Save file selection to file (Unicode),,,Mark,0,242
+cm_SaveDetailsToFile,2039,Save all shown columns to file,,,Mark,0,243
+cm_SaveDetailsToFileA,2043,Save all shown columns to file (ANSI),,,Mark,0,244
+cm_SaveDetailsToFileW,2044,Save all shown columns to file (Unicode),,,Mark,0,245
+cm_SaveHdrDetailsToFile,2093,"Save all shown columns to file, with headers",,,Mark,0,246
+cm_SaveHdrDetailsToFileA,2094,"Save all shown columns to file, with headers (ANSI)",,,Mark,0,247
+cm_SaveHdrDetailsToFileW,2095,"Save all shown columns to file, with headers (Unicode)",,,Mark,0,248
+cm_LoadSelectionFromFile,2032,Read file selection from file,,,Mark,0,249
+cm_LoadSelectionFromClip,2033,Read file selection from clipboard,,,Mark,0,250
+cm_Select,2936,"Select file under cursor, go to next",,,Mark,0,251
+cm_UnSelect,2937,"Remove selection of file, go to next",,,Mark,0,252
+cm_Reverse,2938,"Reverse selection of file, go to next",,,Mark,0,253
+cm_EditPermissionInfo,2200,Permissions dialog (NTFS),,,Security,0,256
+cm_EditAuditInfo,2201,File auditing (NTFS),,,Security,0,257
+cm_EditOwnerInfo,2202,Take ownership (NTFS),,,Security,0,258
+cm_CutToClipboard,2007,Cut selected files to clipboard,,,Clipboard,0,261
+cm_CopyToClipboard,2008,Copy selected files to clipboard,,,Clipboard,0,262
+cm_PasteFromClipboard,2009,Paste from clipboard to current dir,,,Clipboard,0,263
+cm_CopyNamesToClip,2017,Copy filenames to clipboard,45,46,Clipboard,0,264
+cm_CopyFullNamesToClip,2018,Copy names with full path,45,46,Clipboard,0,265
+cm_CopyNetNamesToClip,2021,Copy names with UNC path,45,46,Clipboard,0,266
+cm_CopyPathOfFilesToClip,3035,Copy path name of each file to clipboard,45,46,Clipboard,0,267
+cm_CopySrcPathToClip,2029,Copy source path to clipboard,45,46,Clipboard,0,268
+cm_CopyTrgPathToClip,2030,Copy target path to clipboard,45,46,Clipboard,0,269
+cm_CopyFileDetailsToClip,2036,Copy all shown columns,59,60,Clipboard,0,270
+cm_CopyFpFileDetailsToClip,2037,"Copy all columns, with full path",59,60,Clipboard,0,271
+cm_CopyNetFileDetailsToClip,2038,"Copy all columns, with UNC path",59,60,Clipboard,0,272
+cm_CopyHdrFileDetailsToClip,2090,"Copy all shown columns, with headers",59,60,Clipboard,0,273
+cm_CopyHdrFpFileDetailsToClip,2091,"Copy all columns, with headers+full path",59,60,Clipboard,0,274
+cm_CopyHdrNetFileDetailsToClip,2092,"Copy all columns, with headers+UNC path",59,60,Clipboard,0,275
+cm_FtpConnect,550,Connect to FTP,16,17,FTP,0,278
+cm_FtpNew,551,New FTP connection,17,18,FTP,0,279
+cm_FtpDisconnect,552,Disconnect from FTP,,,FTP,0,280
+cm_FtpHiddenFiles,553,Show hidden FTP files,,,FTP,0,281
+cm_FtpAbort,554,Abort current FTP command,,,FTP,0,282
+cm_FtpResumeDownload,555,Resume aborted download,,,FTP,0,283
+cm_FtpSelectTransferMode,556,"Select Binary, ASCII or Auto mode",,,FTP,0,284
+cm_FtpAddToList,557,Add selected files to download list,,,FTP,0,285
+cm_FtpDownloadList,558,Download files in download list,,,FTP,0,286
+cm_GoToPreviousDir,570,Go back,18,19,Navigation,0,289
+cm_GoToNextDir,571,Go forward,19,20,Navigation,0,290
+cm_DirectoryHistory,572,History list,,,Navigation,0,291
+cm_DirectoryHistoryNoThinning,575,"History list, unfiltered",,,Navigation,0,292
+cm_GoToPreviousLocalDir,573,"Go back, no ftp",18,19,Navigation,0,293
+cm_GoToNextLocalDir,574,"Go forward, no ftp",19,20,Navigation,0,294
+cm_DirectoryHotlist,526,Directory popup menu,,,Navigation,0,295
+cm_GoToRoot,2001,Go to root directory,,,Navigation,0,296
+cm_GoToParent,2002,Go to parent directory,15,16,Navigation,0,297
+cm_GoToDir,2003,Open dir or zip under cursor,,,Navigation,0,298
+cm_OpenDesktop,2121,Desktop folder,,,Navigation,0,299
+cm_OpenDrives,2122,My computer,,,Navigation,0,300
+cm_OpenControls,2123,Control panel,20,21,Navigation,0,301
+cm_OpenFonts,2124,Fonts folder,,,Navigation,0,302
+cm_OpenNetwork,2125,Network neighborhood,,,Navigation,0,303
+cm_OpenPrinters,2126,Printers folder,,,Navigation,0,304
+cm_OpenRecycled,2127,Recycle bin,,,Navigation,0,305
+cm_CDtree,500,Popup directory tree,1,2,Navigation,0,306
+cm_TransferLeft,2024,Transfer dir under cursor to left window,,,Navigation,0,307
+cm_TransferRight,2025,Transfer dir under cursor to right window,,,Navigation,0,308
+cm_EditPath,2912,Edit path field above file list,,,Navigation,0,309
+cm_GoToFirstEntry,2049,Place cursor on first folder or file,,,Navigation,0,310
+cm_GoToFirstFile,2050,Place cursor on first file in list,,,Navigation,0,311
+cm_GoToNextDrive,2051,Go one drive up (C->D),,,Navigation,0,312
+cm_GoToPreviousDrive,2052,Go one drive down,,,Navigation,0,313
+cm_GoToNextSelected,2053,Go to next selected file,,,Navigation,0,314
+cm_GoToPrevSelected,2054,Go to previous selected file,,,Navigation,0,315
+cm_GoToNext,2055,Go to next file,,,Navigation,0,316
+cm_GoToPrev,2056,Go to previous file,,,Navigation,0,317
+cm_GoToLast,2057,Go to last file,,,Navigation,0,318
+cm_GoToDriveA,2061,Switch to drive A,,,Navigation,0,319
+cm_GoToDriveC,2063,Switch to drive C,,,Navigation,0,320
+cm_GoToDriveD,2064,Switch to drive D,,,Navigation,0,321
+cm_GoToDriveE,2065,Switch to drive E,,,Navigation,0,322
+cm_GoToDriveF,2066,"(etc, define your own if)",,,Navigation,0,323
+cm_GoToDriveZ,2086,(you need more drives),,,Navigation,0,324
+cm_OpenDriveByIndex,3025,"Open 1st, 2nd etc. displayed drive (in button bar or alternatively in combobox)",,,Navigation,0,325
+cm_HelpIndex,610,Help index,55,56,Help,0,328
+cm_Keyboard,620,Keyboard help,55,56,Help,0,329
+cm_Register,630,Registration info,55,56,Help,0,330
+cm_VisitHomepage,640,Visit https://www.ghisler.com/,,,Help,0,331
+cm_CheckForUpdates,650,Check for new versions,,,Help,0,332
+cm_About,690,Help/About Total Commander,,,Help,0,333
+cm_Exit,24340,Exit Total Commander,,,Window,0,336
+cm_Minimize,2000,Minimize Total Commander,,,Window,0,337
+cm_Maximize,2015,Maximize Total Commander,,,Window,0,338
+cm_Restore,2016,Restore normal size,,,Window,0,339
+cm_ClearCmdLine,2004,Clear command line,,,Command Line,0,342
+cm_NextCommand,2005,Next command line,,,Command Line,0,343
+cm_PrevCommand,2006,Previous command line,,,Command Line,0,344
+cm_AddPathToCmdline,2019,Copy path to command line,,,Command Line,0,345
+cm_AddFileNameToCmdline,3021,Copy file name only to command line,,,Command Line,0,346
+cm_AddPathAndFileNameToCmdline,3022,Copy path+file name to command line,,,Command Line,0,347
+cm_ShowCmdLineHistory,3023,Open/close command line history,,,Command Line,0,348
+cm_MultiRenameFiles,2400,Rename multiple files,46,47,Tools,0,351
+cm_SysInfo,506,System information,,,Tools,0,352
+cm_OpenTransferManager,559,Background transfer manager,74,75,Tools,0,353
+cm_SearchFor,501,Search for,47,48,Tools,0,354
+cm_SearchForInCurDir,517,Search in directory under the cursor,47,48,Tools,0,355
+cm_SearchStandalone,545,Search in separate process,47,48,Tools,0,356
+cm_FileSync,2020,Synchronize directories,48,49,Tools,0,357
+cm_Associate,507,Associate,,,Tools,0,358
+cm_InternalAssociate,519,Define internal associations,,,Tools,0,359
+cm_CompareFilesByContent,2022,File comparison,49,50,Tools,0,360
+cm_IntCompareFilesByContent,2040,Use internal compare tool,49,50,Tools,0,361
+cm_CommandBrowser,2924,Browse internal commands,82,83,Tools,0,362
+cm_SeparateQuickView,2941,Separate quick view window,22,23,Tools,0,363
+cm_SeparateQuickInternalOnly,2942,"Separate quick view, no plugins",22,23,Tools,0,364
+cm_UpdateQuickView,2946,Reload file in current quick view,,,Tools,0,365
+cm_VisButtonBar,2901,Show/hide button bar,,,View,0,368
+cm_VisButtonBar2,2944,Show/hide vertical button bar,,,View,0,369
+cm_VisDriveButtons,2902,Show/hide drive button bars,,,View,0,370
+cm_VisTwoDriveButtons,2903,Show/hide two drive bars,,,View,0,371
+cm_VisFlatDriveButtons,2904,Buttons: Flat/normal mode,,,View,0,372
+cm_VisFlatInterface,2905,Interface: Flat/normal mode,,,View,0,373
+cm_VisDriveCombo,2906,Show/hide drive combobox,,,View,0,374
+cm_VisCurDir,2907,Show/hide current directory,,,View,0,375
+cm_VisBreadCrumbs,2926,Show/hide Breadcrumb bar,,,View,0,376
+cm_VisTabHeader,2908,Show/hide tab header (sorting),,,View,0,377
+cm_VisStatusBar,2909,Show/hide status bar,,,View,0,378
+cm_VisCmdLine,2910,Show/hide Command line,,,View,0,379
+cm_VisKeyButtons,2911,Show/hide function key buttons,,,View,0,380
+cm_ShowHint,2914,Show file tip window,,,View,0,381
+cm_ShowQuickSearch,2915,Show name search window,,,View,0,382
+cm_QuickSearch,3018,"Show name search window, quick filter off",,,View,0,383
+cm_QuickFilter,3019,"Show name search window, quick filter on",,,View,0,384
+cm_VerticalPanels,305,File windows above each other,23,24,View,0,385
+cm_SwitchLongNames,2010,Turn long names on and off,,,View,0,386
+cm_RereadSource,540,Reread source,0,1,View,0,387
+cm_ShowOnlySelected,2023,Hide files which aren't selected,73,74,View,0,388
+cm_SwitchHidSys,2011,Turn hidden/system files on and off,79,80,View,0,389
+cm_SwitchHid,3013,Turn hidden files on and off,79,80,View,0,390
+cm_SwitchSys,3014,Turn system files on and off,79,80,View,0,391
+cm_Switch83Names,2013,Turn 8.3 names lowercase on/off,,,View,0,392
+cm_SwitchDirSort,2012,Turn directory sorting by name on/off,,,View,0,393
+cm_DirBranch,2026,Show all files in current dir and all subdirs,50,51,View,0,394
+cm_DirBranchSel,2046,"Show selected files, and all in selected subdirs",50,51,View,0,395
+cm_50Percent,909,Window separator at 50%,,,View,0,396
+cm_100Percent,910,Window separator at 100%,,,View,0,397
+cm_VisDirTabs,2916,Show/hide folder tabs,,,View,0,398
+cm_VisXPthemeBackground,2923,Show/hide XP theme background,,,View,0,399
+cm_SwitchOverlayIcons,2917,Switch icon overlays on/off,,,View,0,400
+cm_VisHistHotButtons,2919,Show/hide dir history+hotlist,,,View,0,401
+cm_SwitchWatchDirs,2921,Enable/disable WatchDirs auto-refresh temporarily,80,81,View,0,402
+cm_SwitchIgnoreList,2922,Enable/disable ignore list file to not show file names,81,82,View,0,403
+cm_SwitchX64Redirection,2925,64-bit Windows: Redirect 32-bit system32 dir off/on,,,View,0,404
+cm_SeparateTreeOff,3200,Disable separate tree panel,76,77,View,0,405
+cm_SeparateTree1,3201,One separate tree panel,77,78,View,0,406
+cm_SeparateTree2,3202,Two separate tree panels,78,79,View,0,407
+cm_SwitchSeparateTree,3203,Switch through tree panel options,51,52,View,0,408
+cm_ToggleSeparateTree1,3204,One separate tree panel on/off,77,78,View,0,409
+cm_ToggleSeparateTree2,3205,Two separate tree panels on/off,78,79,View,0,410
+cm_ChangeArchiveEncoding,2948,Show popup menu to change archive name encoding,,,View,0,411
+cm_SwitchDarkMode,2950,Turn dark mode on and off,,,View,0,412
+cm_EnableDarkMode,2951,Turn dark mode on,,,View,0,413
+cm_DisableDarkMode,2952,Turn dark mode off,,,View,0,414
+cm_SwitchColorsByFileType,2957,Enable/disable color filters,,,View,0,415
+cm_SwitchFileTipWindows,2959,Enable/disable file tooltips,,,View,0,416
+cm_ZoomIn,2953,Enlarge thumbnails (max 200%),,,View,0,417
+cm_ZoomOut,2954,Make thumbnails smaller (min 10%),,,View,0,418
+cm_UserMenu1,701,Start first menu item in Start menu,,,User,0,421
+cm_UserMenu2,702,Second item,,,User,0,422
+cm_UserMenu3,703,Third item,,,User,0,423
+cm_UserMenu4,704,etc.,,,User,0,424
+cm_UserMenu5,705,,,,User,0,425
+cm_UserMenu6,706,,,,User,0,426
+cm_UserMenu7,707,,,,User,0,427
+cm_UserMenu8,708,You can add more,,,User,0,428
+cm_UserMenu9,709,custom user menu ids,,,User,0,429
+cm_UserMenu10,710,in totalcmd.inc!,,,User,0,430
+cm_OpenNewTab,3001,Open new tab,83,84,Tabs,0,433
+cm_OpenNewTabBg,3002,Open new tab in background,83,84,Tabs,0,434
+cm_OpenNewTabOther,3027,Open new tab (other window),83,84,Tabs,0,435
+cm_OpenNewTabBgOther,3028,Open new tab in background (other window),83,84,Tabs,0,436
+cm_OpenDirInNewTab,3003,Open dir under cursor in tab,83,84,Tabs,0,437
+cm_OpenDirInNewTabOther,3004,Open dir under cursor (other window),83,84,Tabs,0,438
+cm_SwitchToNextTab,3005,Switch to next Tab (as Ctrl+Tab),,,Tabs,0,439
+cm_SwitchToPreviousTab,3006,Switch to previous Tab (Ctrl+Shift+Tab),,,Tabs,0,440
+cm_MoveTabLeft,3015,Move current tab to the left,,,Tabs,0,441
+cm_MoveTabRight,3016,Move current tab to the right,,,Tabs,0,442
+cm_CloseCurrentTab,3007,Close tab,84,85,Tabs,0,443
+cm_CloseAllTabs,3008,Close all,85,86,Tabs,0,444
+cm_CloseDuplicateTabs,3017,Close duplicate tabs,85,86,Tabs,0,445
+cm_DirTabsShowMenu,3009,Show tab menu,,,Tabs,0,446
+cm_RenameTab,3024,Rename current tab,,,Tabs,0,447
+cm_ToggleLockCurrentTab,3010,Turn on/off tab locking,,,Tabs,0,448
+cm_ToggleLockDcaCurrentTab,3012,Same but with dir changes allowed,,,Tabs,0,449
+cm_SetTabOptionNormal,3029,Turn off tab locking,,,Tabs,0,450
+cm_SetTabOptionPathLocked,3030,Turn on tab locking,,,Tabs,0,451
+cm_SetTabOptionPathResets,3031,Turn on tab locking with dir changes allowed,,,Tabs,0,452
+cm_SetAllTabsOptionNormal,3032,Turn off tab locking for all tabs,,,Tabs,0,453
+cm_SetAllTabsOptionPathLocked,3033,Turn on tab locking for all tabs,,,Tabs,0,454
+cm_SetAllTabsOptionPathResets,3034,Turn on tab locking with dir changes allowed for all tabs,,,Tabs,0,455
+cm_ExchangeWithTabs,535,Swap all Tabs,37,38,Tabs,0,456
+cm_GoToLockedDir,3011,Go to the base dir of locked tab,,,Tabs,0,457
+cm_SrcTabsList,5515,Source: Show list of all open tabs,,,Tabs,0,458
+cm_TrgTabsList,5516,Target: Show list of all open tabs,,,Tabs,0,459
+cm_LeftTabsList,5517,Left: Show list of all open tabs,,,Tabs,0,460
+cm_RightTabsList,5518,Right: Show list of all open tabs,,,Tabs,0,461
+cm_SrcActivateTab1,5001,Activate first tab,,,Tabs,0,462
+cm_SrcActivateTab2,5002,Activate second tab,,,Tabs,0,463
+cm_SrcActivateTab3,5003,(Source window),,,Tabs,0,464
+cm_SrcActivateTab4,5004,etc.,,,Tabs,0,465
+cm_SrcActivateTab5,5005,,,,Tabs,0,466
+cm_SrcActivateTab6,5006,,,,Tabs,0,467
+cm_SrcActivateTab7,5007,,,,Tabs,0,468
+cm_SrcActivateTab8,5008,,,,Tabs,0,469
+cm_SrcActivateTab9,5009,,,,Tabs,0,470
+cm_SrcActivateTab10,5010,(up to 99 items),,,Tabs,0,471
+cm_TrgActivateTab1,5101,Activate first tab,,,Tabs,0,472
+cm_TrgActivateTab2,5102,Activate second tab,,,Tabs,0,473
+cm_TrgActivateTab3,5103,(Target window),,,Tabs,0,474
+cm_TrgActivateTab4,5104,etc.,,,Tabs,0,475
+cm_TrgActivateTab5,5105,,,,Tabs,0,476
+cm_TrgActivateTab6,5106,,,,Tabs,0,477
+cm_TrgActivateTab7,5107,,,,Tabs,0,478
+cm_TrgActivateTab8,5108,,,,Tabs,0,479
+cm_TrgActivateTab9,5109,,,,Tabs,0,480
+cm_TrgActivateTab10,5110,,,,Tabs,0,481
+cm_LeftActivateTab1,5201,Activate first tab,,,Tabs,0,482
+cm_LeftActivateTab2,5202,Activate second tab,,,Tabs,0,483
+cm_LeftActivateTab3,5203,(Left window),,,Tabs,0,484
+cm_LeftActivateTab4,5204,etc.,,,Tabs,0,485
+cm_LeftActivateTab5,5205,,,,Tabs,0,486
+cm_LeftActivateTab6,5206,,,,Tabs,0,487
+cm_LeftActivateTab7,5207,,,,Tabs,0,488
+cm_LeftActivateTab8,5208,,,,Tabs,0,489
+cm_LeftActivateTab9,5209,,,,Tabs,0,490
+cm_LeftActivateTab10,5210,,,,Tabs,0,491
+cm_RightActivateTab1,5301,Activate first tab,,,Tabs,0,492
+cm_RightActivateTab2,5302,Activate second tab,,,Tabs,0,493
+cm_RightActivateTab3,5303,(Right window),,,Tabs,0,494
+cm_RightActivateTab4,5304,etc.,,,Tabs,0,495
+cm_RightActivateTab5,5305,,,,Tabs,0,496
+cm_RightActivateTab6,5306,,,,Tabs,0,497
+cm_RightActivateTab7,5307,,,,Tabs,0,498
+cm_RightActivateTab8,5308,,,,Tabs,0,499
+cm_RightActivateTab9,5309,,,,Tabs,0,500
+cm_RightActivateTab10,5310,,,,Tabs,0,501
+cm_SrcSortByCol1,6001,Sort by first column,,,Sorting,0,504
+cm_SrcSortByCol2,6002,Sort by second column,,,Sorting,0,505
+cm_SrcSortByCol3,6003,(source window),,,Sorting,0,506
+cm_SrcSortByCol4,6004,etc.,,,Sorting,0,507
+cm_SrcSortByCol5,6005,,,,Sorting,0,508
+cm_SrcSortByCol6,6006,,,,Sorting,0,509
+cm_SrcSortByCol7,6007,,,,Sorting,0,510
+cm_SrcSortByCol8,6008,,,,Sorting,0,511
+cm_SrcSortByCol9,6009,,,,Sorting,0,512
+cm_SrcSortByCol10,6010,,,,Sorting,0,513
+cm_SrcSortByCol99,6099,,,,Sorting,0,514
+cm_TrgSortByCol1,6101,Sort by first column,,,Sorting,0,516
+cm_TrgSortByCol2,6102,Sort by second column,,,Sorting,0,517
+cm_TrgSortByCol3,6103,(target window),,,Sorting,0,518
+cm_TrgSortByCol4,6104,etc.,,,Sorting,0,519
+cm_TrgSortByCol5,6105,,,,Sorting,0,520
+cm_TrgSortByCol6,6106,,,,Sorting,0,521
+cm_TrgSortByCol7,6107,,,,Sorting,0,522
+cm_TrgSortByCol8,6108,,,,Sorting,0,523
+cm_TrgSortByCol9,6109,,,,Sorting,0,524
+cm_TrgSortByCol10,6110,,,,Sorting,0,525
+cm_TrgSortByCol99,6199,,,,Sorting,0,526
+cm_LeftSortByCol1,6201,Sort by first column,,,Sorting,0,528
+cm_LeftSortByCol2,6202,Sort by second column,,,Sorting,0,529
+cm_LeftSortByCol3,6203,(left window),,,Sorting,0,530
+cm_LeftSortByCol4,6204,etc.,,,Sorting,0,531
+cm_LeftSortByCol5,6205,,,,Sorting,0,532
+cm_LeftSortByCol6,6206,,,,Sorting,0,533
+cm_LeftSortByCol7,6207,,,,Sorting,0,534
+cm_LeftSortByCol8,6208,,,,Sorting,0,535
+cm_LeftSortByCol9,6209,,,,Sorting,0,536
+cm_LeftSortByCol10,6210,,,,Sorting,0,537
+cm_LeftSortByCol99,6299,,,,Sorting,0,538
+cm_RightSortByCol1,6301,Sort by first column,,,Sorting,0,540
+cm_RightSortByCol2,6302,Sort by second column,,,Sorting,0,541
+cm_RightSortByCol3,6303,(right window),,,Sorting,0,542
+cm_RightSortByCol4,6304,etc.,,,Sorting,0,543
+cm_RightSortByCol5,6305,,,,Sorting,0,544
+cm_RightSortByCol6,6306,,,,Sorting,0,545
+cm_RightSortByCol7,6307,,,,Sorting,0,546
+cm_RightSortByCol8,6308,,,,Sorting,0,547
+cm_RightSortByCol9,6309,,,,Sorting,0,548
+cm_RightSortByCol10,6310,,,,Sorting,0,549
+cm_RightSortByCol99,6399,,,,Sorting,0,550
+cm_SrcCustomView1,271,Source: Custom columns 1,,,Custom Column Views,0,553
+cm_SrcCustomView2,272,(user defined columns),,,Custom Column Views,0,554
+cm_SrcCustomView3,273,etc.,,,Custom Column Views,0,555
+cm_SrcCustomView4,274,,,,Custom Column Views,0,556
+cm_SrcCustomView5,275,,,,Custom Column Views,0,557
+cm_SrcCustomView6,276,,,,Custom Column Views,0,558
+cm_SrcCustomView7,277,,,,Custom Column Views,0,559
+cm_SrcCustomView8,278,,,,Custom Column Views,0,560
+cm_SrcCustomView9,279,etc. until 299,,,Custom Column Views,0,561
+cm_TrgCustomView1,421,Target: Custom columns 1,,,Custom Column Views,0,562
+cm_TrgCustomView2,422,(user defined columns),,,Custom Column Views,0,563
+cm_TrgCustomView3,423,etc.,,,Custom Column Views,0,564
+cm_TrgCustomView4,424,,,,Custom Column Views,0,565
+cm_TrgCustomView5,425,,,,Custom Column Views,0,566
+cm_TrgCustomView6,426,,,,Custom Column Views,0,567
+cm_TrgCustomView7,427,,,,Custom Column Views,0,568
+cm_TrgCustomView8,428,,,,Custom Column Views,0,569
+cm_TrgCustomView9,429,etc. until 449,,,Custom Column Views,0,570
+cm_LeftCustomView1,71,Left: Custom columns 1,,,Custom Column Views,0,571
+cm_LeftCustomView2,72,(user defined columns),,,Custom Column Views,0,572
+cm_LeftCustomView3,73,etc.,,,Custom Column Views,0,573
+cm_LeftCustomView4,74,,,,Custom Column Views,0,574
+cm_LeftCustomView5,75,,,,Custom Column Views,0,575
+cm_LeftCustomView6,76,,,,Custom Column Views,0,576
+cm_LeftCustomView7,77,,,,Custom Column Views,0,577
+cm_LeftCustomView8,78,,,,Custom Column Views,0,578
+cm_LeftCustomView9,79,,,,Custom Column Views,0,579
+cm_RightCustomView1,171,Right: Custom columns 1,,,Custom Column Views,0,580
+cm_RightCustomView2,172,(user defined columns),,,Custom Column Views,0,581
+cm_RightCustomView3,173,etc.,,,Custom Column Views,0,582
+cm_RightCustomView4,174,,,,Custom Column Views,0,583
+cm_RightCustomView5,175,,,,Custom Column Views,0,584
+cm_RightCustomView6,176,,,,Custom Column Views,0,585
+cm_RightCustomView7,177,,,,Custom Column Views,0,586
+cm_RightCustomView8,178,,,,Custom Column Views,0,587
+cm_RightCustomView9,179,,,,Custom Column Views,0,588
+cm_SrcNextCustomView,5501,Source: Next custom view,52,53,Custom Column Views,0,589
+cm_SrcPrevCustomView,5502,Source: Previous custom view,52,53,Custom Column Views,0,590
+cm_TrgNextCustomView,5503,Target: Next custom view,52,53,Custom Column Views,0,591
+cm_TrgPrevCustomView,5504,Target: Previous custom view,52,53,Custom Column Views,0,592
+cm_LeftNextCustomView,5505,Left: Next custom view,52,53,Custom Column Views,0,593
+cm_LeftPrevCustomView,5506,Left: Previous custom view,52,53,Custom Column Views,0,594
+cm_RightNextCustomView,5507,Right: Next custom view,52,53,Custom Column Views,0,595
+cm_RightPrevCustomView,5508,Right: Previous custom view,52,53,Custom Column Views,0,596
+cm_LoadAllOnDemandFields,5512,Load on demand fields for all files,,,Custom Column Views,0,597
+cm_LoadSelOnDemandFields,5513,Load on demand fields for selected files,,,Custom Column Views,0,598
+cm_ContentStopLoadFields,5514,Stop loading on demand fields,,,Custom Column Views,0,599
+cm_LeftSwitchToThisCustomView,5510,"For scripting, lparam=view",,,Custom Column Views,0,600
+cm_RightSwitchToThisCustomView,5511,"For scripting, lparam=view",,,Custom Column Views,0,601
+cm_ToggleAutoViewModeSwitch,2947,Turn automatic view mode switching on/off,,,View Modes,0,604
+cm_SrcViewMode0,8500,Source: Default view mode (no colors or icons),,,View Modes,0,605
+cm_SrcViewMode1,8501,Source: View mode 1,,,View Modes,0,606
+cm_SrcViewMode2,8502,(e.g. for tab and background colors),,,View Modes,0,607
+cm_SrcViewMode3,8503,etc.,,,View Modes,0,608
+cm_SrcViewMode4,8504,,,,View Modes,0,609
+cm_SrcViewMode5,8505,,,,View Modes,0,610
+cm_SrcViewMode6,8506,,,,View Modes,0,611
+cm_SrcViewMode7,8507,,,,View Modes,0,612
+cm_SrcViewMode8,8508,,,,View Modes,0,613
+cm_SrcViewMode9,8509,etc. until 8749,,,View Modes,0,614
+cm_TrgViewMode0,8750,Target: Default view mode (no colors or icons),,,View Modes,0,615
+cm_TrgViewMode1,8751,Target: View mode 1,,,View Modes,0,616
+cm_TrgViewMode2,8752,(e.g. for tab and background colors),,,View Modes,0,617
+cm_TrgViewMode3,8753,etc.,,,View Modes,0,618
+cm_TrgViewMode4,8754,,,,View Modes,0,619
+cm_TrgViewMode5,8755,,,,View Modes,0,620
+cm_TrgViewMode6,8756,,,,View Modes,0,621
+cm_TrgViewMode7,8757,,,,View Modes,0,622
+cm_TrgViewMode8,8758,,,,View Modes,0,623
+cm_TrgViewMode9,8759,etc. until 8999,,,View Modes,0,624
+cm_LeftViewMode0,8000,Left: Default view mode (no colors or icons),,,View Modes,0,625
+cm_LeftViewMode1,8001,Left: View mode 1,,,View Modes,0,626
+cm_LeftViewMode2,8002,(e.g. for tab and background colors),,,View Modes,0,627
+cm_LeftViewMode3,8003,etc.,,,View Modes,0,628
+cm_LeftViewMode4,8004,,,,View Modes,0,629
+cm_LeftViewMode5,8005,,,,View Modes,0,630
+cm_LeftViewMode6,8006,,,,View Modes,0,631
+cm_LeftViewMode7,8007,,,,View Modes,0,632
+cm_LeftViewMode8,8008,,,,View Modes,0,633
+cm_LeftViewMode9,8009,etc. until 8249,,,View Modes,0,634
+cm_RightViewMode0,8250,Right: Default view mode (no colors or icons),,,View Modes,0,635
+cm_RightViewMode1,8251,Right: View mode 1,,,View Modes,0,636
+cm_RightViewMode2,8252,(e.g. for tab and background colors),,,View Modes,0,637
+cm_RightViewMode3,8253,etc.,,,View Modes,0,638
+cm_RightViewMode4,8254,,,,View Modes,0,639
+cm_RightViewMode5,8255,,,,View Modes,0,640
+cm_RightViewMode6,8256,,,,View Modes,0,641
+cm_RightViewMode7,8257,,,,View Modes,0,642
+cm_RightViewMode8,8258,,,,View Modes,0,643
+cm_RightViewMode9,8259,etc. until 8499,,,View Modes,0,644
+CD <directory>,-2,Switch to the given directory,,,Commands with Parameters,1,648
+OPENTABS <filename>,-3,Open tabs from saved .tab file (supports modifiers L and R),,,Commands with Parameters,1,649
+APPENDTABS <filename>,-4,Append tabs to existing tabs (supports modifiers L and R),,,Commands with Parameters,1,650
+FTPOPEN <conf. ftp server>,-5,Open stored ftp connection,,,Commands with Parameters,1,651
+SYNCOPEN <sync operation>,-6,Open stored sync operation,,,Commands with Parameters,1,652
+LOADSEARCH <stored search>,-7,Open stored search operation,,,Commands with Parameters,1,653
+OPENBAR <filename>,-8,Load button bar from file,,,Commands with Parameters,1,654
+MULTIRENAME <operation name>,-9,Open stored multi-rename operation,,,Commands with Parameters,1,655
+OPENCUSTOMVIEW <view name>,-10,"Switch to custom columns view (supports modifiers L, R, S, T and B)",,,Commands with Parameters,1,656
+SELECTFILES <*.ext *.ex2>,-11,"Select files of specified types (supports modifiers D, B, U, L, R, T and S)",,,Commands with Parameters,1,657
+CM_WAIT <time>,-12,Wait x milliseconds,,,Commands with Parameters,1,658
+SAVETABS <filename>,-13,"Save tabs to .tab file, active side",,,Commands with Parameters,1,659
+SAVETABSL <filename>,-14,"Save tabs to .tab file, left side",,,Commands with Parameters,1,660
+SAVETABSR <filename>,-15,"Save tabs to .tab file, right side",,,Commands with Parameters,1,661
+SAVETABS2 <filename>,-16,"Save tabs to .tab file, both sides (active=first)",,,Commands with Parameters,1,662
+SAVETABS2L <filename>,-17,"Save tabs to .tab file, both sides (left=first)",,,Commands with Parameters,1,663
+SAVETABS2R <filename>,-18,"Save tabs to .tab file, both sides (right=first)",,,Commands with Parameters,1,664
+OPENLANGUAGEFILE <wcmd_xyz.lng>,-19,Open specific LNG/MNU file pair from 'language' subdir,,,Commands with Parameters,1,665
+OPENBAR1 <filename>,-20,Load main button bar from file,,,Commands with Parameters,1,666
+OPENBAR2 <filename>,-21,Load vertical button bar from file,,,Commands with Parameters,1,667
+SAVESELECTION <filename>,-22,Save selection to file (supports modifiers A and W),,,Commands with Parameters,1,668
+SAVEDETAILS <filename>,-23,"Save selection with all details to file (supports modifiers A, W and H)",,,Commands with Parameters,1,669
+LOADSELECTION <filename>,-24,Load selection from file,,,Commands with Parameters,1,670
+LOADLIST <filename>,-25,Load complete list (like search result) from file (supports modifier 0 = no error dialogs),,,Commands with Parameters,1,671
+ZIPFROMLIST <archive name> <filelist>,-26,"Pack files from list (supports parameters -m, -o, -os, -on, -c0..-c3 and -0..-9)",,,Commands with Parameters,1,672
+OPENATTRIBUTES <parameters>,-27,"Change Attributes dialog: +f (subfolders), +a/-a +r/-r +h/-h +s/-s +L/+L2 +c +dDate +tTime Plugin_settings",,,Commands with Parameters,1,673
+OPENBARMENU <filename>,-28,Open button bar file as dropdown menu,,,Commands with Parameters,1,674

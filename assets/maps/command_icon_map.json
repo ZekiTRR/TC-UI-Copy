@@ -1,0 +1,6212 @@
+[
+  {
+    "command": "cm_SrcComments",
+    "command_id": 300,
+    "description": "Source: Show comments",
+    "icon_index": 21,
+    "icon_resource_id": 22,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 2
+  },
+  {
+    "command": "cm_SrcShort",
+    "command_id": 301,
+    "description": "Source: Only file names",
+    "icon_index": 3,
+    "icon_resource_id": 4,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 3
+  },
+  {
+    "command": "cm_SrcLong",
+    "command_id": 302,
+    "description": "Source: All file details",
+    "icon_index": 4,
+    "icon_resource_id": 5,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 4
+  },
+  {
+    "command": "cm_SrcTree",
+    "command_id": 303,
+    "description": "Source: Directory tree",
+    "icon_index": 2,
+    "icon_resource_id": 3,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 5
+  },
+  {
+    "command": "cm_SrcQuickView",
+    "command_id": 304,
+    "description": "Source: Quick view panel",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 6
+  },
+  {
+    "command": "cm_SrcQuickInternalOnly",
+    "command_id": 306,
+    "description": "Source: Quick view, no plugins",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 7
+  },
+  {
+    "command": "cm_SrcHideQuickView",
+    "command_id": 307,
+    "description": "Source: Quick view panel off",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 8
+  },
+  {
+    "command": "cm_SrcExecs",
+    "command_id": 311,
+    "description": "Source: Only programs",
+    "icon_index": 12,
+    "icon_resource_id": 13,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 9
+  },
+  {
+    "command": "cm_SrcAllFiles",
+    "command_id": 312,
+    "description": "Source: All files",
+    "icon_index": 13,
+    "icon_resource_id": 14,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 10
+  },
+  {
+    "command": "cm_SrcUserSpec",
+    "command_id": 313,
+    "description": "Source: Last selected",
+    "icon_index": 24,
+    "icon_resource_id": 25,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 11
+  },
+  {
+    "command": "cm_SrcUserDef",
+    "command_id": 314,
+    "description": "Source: Select user type",
+    "icon_index": 25,
+    "icon_resource_id": 26,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 12
+  },
+  {
+    "command": "cm_SrcByName",
+    "command_id": 321,
+    "description": "Source: Sort by name",
+    "icon_index": 5,
+    "icon_resource_id": 6,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 13
+  },
+  {
+    "command": "cm_SrcByExt",
+    "command_id": 322,
+    "description": "Source: Sort by extension",
+    "icon_index": 6,
+    "icon_resource_id": 7,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 14
+  },
+  {
+    "command": "cm_SrcBySize",
+    "command_id": 323,
+    "description": "Source: Sort by size",
+    "icon_index": 8,
+    "icon_resource_id": 9,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 15
+  },
+  {
+    "command": "cm_SrcByDateTime",
+    "command_id": 324,
+    "description": "Source: Sort by date",
+    "icon_index": 7,
+    "icon_resource_id": 8,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 16
+  },
+  {
+    "command": "cm_SrcUnsorted",
+    "command_id": 325,
+    "description": "Source: Unsorted",
+    "icon_index": 9,
+    "icon_resource_id": 10,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 17
+  },
+  {
+    "command": "cm_SrcNegOrder",
+    "command_id": 330,
+    "description": "Source: Reversed order",
+    "icon_index": 10,
+    "icon_resource_id": 11,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 18
+  },
+  {
+    "command": "cm_SrcOpenDrives",
+    "command_id": 331,
+    "description": "Source: Open drive list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 19
+  },
+  {
+    "command": "cm_SrcThumbs",
+    "command_id": 269,
+    "description": "Source: Thumbnail view",
+    "icon_index": 26,
+    "icon_resource_id": 27,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 20
+  },
+  {
+    "command": "cm_SrcCustomViewMenu",
+    "command_id": 270,
+    "description": "Source: Custom view menu",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 21
+  },
+  {
+    "command": "cm_SrcPathFocus",
+    "command_id": 332,
+    "description": "Source: Put focus on path",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 22
+  },
+  {
+    "command": "cm_SrcViewModeList",
+    "command_id": 333,
+    "description": "Source: View mode menu",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Source",
+    "parameterized": false,
+    "source_line": 23
+  },
+  {
+    "command": "cm_LeftComments",
+    "command_id": 100,
+    "description": "Left: Show comments",
+    "icon_index": 21,
+    "icon_resource_id": 22,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 26
+  },
+  {
+    "command": "cm_LeftShort",
+    "command_id": 101,
+    "description": "Left: Only file names",
+    "icon_index": 3,
+    "icon_resource_id": 4,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 27
+  },
+  {
+    "command": "cm_LeftLong",
+    "command_id": 102,
+    "description": "Left: All file details",
+    "icon_index": 4,
+    "icon_resource_id": 5,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 28
+  },
+  {
+    "command": "cm_LeftTree",
+    "command_id": 103,
+    "description": "Left: Directory tree",
+    "icon_index": 2,
+    "icon_resource_id": 3,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 29
+  },
+  {
+    "command": "cm_LeftQuickView",
+    "command_id": 104,
+    "description": "Left: Quick view panel",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 30
+  },
+  {
+    "command": "cm_LeftQuickInternalOnly",
+    "command_id": 106,
+    "description": "Left: Quick view, no plugins",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 31
+  },
+  {
+    "command": "cm_LeftHideQuickView",
+    "command_id": 107,
+    "description": "Left: Quick view panel off",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 32
+  },
+  {
+    "command": "cm_LeftExecs",
+    "command_id": 111,
+    "description": "Left: Only programs",
+    "icon_index": 12,
+    "icon_resource_id": 13,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 33
+  },
+  {
+    "command": "cm_LeftAllFiles",
+    "command_id": 112,
+    "description": "Left: All files",
+    "icon_index": 13,
+    "icon_resource_id": 14,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 34
+  },
+  {
+    "command": "cm_LeftUserSpec",
+    "command_id": 113,
+    "description": "Left: Last selected",
+    "icon_index": 24,
+    "icon_resource_id": 25,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 35
+  },
+  {
+    "command": "cm_LeftUserDef",
+    "command_id": 114,
+    "description": "Left: Select user type",
+    "icon_index": 25,
+    "icon_resource_id": 26,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 36
+  },
+  {
+    "command": "cm_LeftByName",
+    "command_id": 121,
+    "description": "Left: Sort by name",
+    "icon_index": 5,
+    "icon_resource_id": 6,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 37
+  },
+  {
+    "command": "cm_LeftByExt",
+    "command_id": 122,
+    "description": "Left: Sort by extension",
+    "icon_index": 6,
+    "icon_resource_id": 7,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 38
+  },
+  {
+    "command": "cm_LeftBySize",
+    "command_id": 123,
+    "description": "Left: Sort by size",
+    "icon_index": 8,
+    "icon_resource_id": 9,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 39
+  },
+  {
+    "command": "cm_LeftByDateTime",
+    "command_id": 124,
+    "description": "Left: Sort by date",
+    "icon_index": 7,
+    "icon_resource_id": 8,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 40
+  },
+  {
+    "command": "cm_LeftUnsorted",
+    "command_id": 125,
+    "description": "Left: Unsorted",
+    "icon_index": 9,
+    "icon_resource_id": 10,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 41
+  },
+  {
+    "command": "cm_LeftNegOrder",
+    "command_id": 130,
+    "description": "Left: Reversed order",
+    "icon_index": 10,
+    "icon_resource_id": 11,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 42
+  },
+  {
+    "command": "cm_LeftOpenDrives",
+    "command_id": 131,
+    "description": "Left: Open drive list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 43
+  },
+  {
+    "command": "cm_LeftPathFocus",
+    "command_id": 132,
+    "description": "Left: Put focus on path",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 44
+  },
+  {
+    "command": "cm_LeftDirBranch",
+    "command_id": 2034,
+    "description": "Left: Branch view",
+    "icon_index": 50,
+    "icon_resource_id": 51,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 45
+  },
+  {
+    "command": "cm_LeftDirBranchSel",
+    "command_id": 2047,
+    "description": "Left: Branch view, only selected",
+    "icon_index": 50,
+    "icon_resource_id": 51,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 46
+  },
+  {
+    "command": "cm_LeftThumbs",
+    "command_id": 69,
+    "description": "Left: Thumbnail view",
+    "icon_index": 26,
+    "icon_resource_id": 27,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 47
+  },
+  {
+    "command": "cm_LeftCustomViewMenu",
+    "command_id": 70,
+    "description": "Left: Custom view menu",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 48
+  },
+  {
+    "command": "cm_LeftViewModeList",
+    "command_id": 133,
+    "description": "Left: View mode menu",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Left",
+    "parameterized": false,
+    "source_line": 49
+  },
+  {
+    "command": "cm_RightComments",
+    "command_id": 200,
+    "description": "Right: Show comments",
+    "icon_index": 21,
+    "icon_resource_id": 22,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 52
+  },
+  {
+    "command": "cm_RightShort",
+    "command_id": 201,
+    "description": "Right: Only file names",
+    "icon_index": 3,
+    "icon_resource_id": 4,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 53
+  },
+  {
+    "command": "cm_RightLong",
+    "command_id": 202,
+    "description": "Right: All file details",
+    "icon_index": 4,
+    "icon_resource_id": 5,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 54
+  },
+  {
+    "command": "cm_RightTree",
+    "command_id": 203,
+    "description": "Right: Directory tree",
+    "icon_index": 2,
+    "icon_resource_id": 3,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 55
+  },
+  {
+    "command": "cm_RightQuickView",
+    "command_id": 204,
+    "description": "Right: Quick view panel",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 56
+  },
+  {
+    "command": "cm_RightQuickInternalOnly",
+    "command_id": 206,
+    "description": "Right: Quick view, no plugins",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 57
+  },
+  {
+    "command": "cm_RightHideQuickView",
+    "command_id": 207,
+    "description": "Right: Quick view panel off",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 58
+  },
+  {
+    "command": "cm_RightExecs",
+    "command_id": 211,
+    "description": "Right: Only programs",
+    "icon_index": 12,
+    "icon_resource_id": 13,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 59
+  },
+  {
+    "command": "cm_RightAllFiles",
+    "command_id": 212,
+    "description": "Right: All files",
+    "icon_index": 13,
+    "icon_resource_id": 14,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 60
+  },
+  {
+    "command": "cm_RightUserSpec",
+    "command_id": 213,
+    "description": "Right: Last selected",
+    "icon_index": 24,
+    "icon_resource_id": 25,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 61
+  },
+  {
+    "command": "cm_RightUserDef",
+    "command_id": 214,
+    "description": "Right: Select user type",
+    "icon_index": 25,
+    "icon_resource_id": 26,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 62
+  },
+  {
+    "command": "cm_RightByName",
+    "command_id": 221,
+    "description": "Right: Sort by name",
+    "icon_index": 5,
+    "icon_resource_id": 6,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 63
+  },
+  {
+    "command": "cm_RightByExt",
+    "command_id": 222,
+    "description": "Right: Sort by extension",
+    "icon_index": 6,
+    "icon_resource_id": 7,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 64
+  },
+  {
+    "command": "cm_RightBySize",
+    "command_id": 223,
+    "description": "Right: Sort by size",
+    "icon_index": 8,
+    "icon_resource_id": 9,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 65
+  },
+  {
+    "command": "cm_RightByDateTime",
+    "command_id": 224,
+    "description": "Right: Sort by date",
+    "icon_index": 7,
+    "icon_resource_id": 8,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 66
+  },
+  {
+    "command": "cm_RightUnsorted",
+    "command_id": 225,
+    "description": "Right: Unsorted",
+    "icon_index": 9,
+    "icon_resource_id": 10,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 67
+  },
+  {
+    "command": "cm_RightNegOrder",
+    "command_id": 230,
+    "description": "Right: Reversed order",
+    "icon_index": 10,
+    "icon_resource_id": 11,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 68
+  },
+  {
+    "command": "cm_RightOpenDrives",
+    "command_id": 231,
+    "description": "Right: Open drive list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 69
+  },
+  {
+    "command": "cm_RightPathFocus",
+    "command_id": 232,
+    "description": "Right: Put focus on path",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 70
+  },
+  {
+    "command": "cm_RightDirBranch",
+    "command_id": 2035,
+    "description": "Right: Branch view",
+    "icon_index": 50,
+    "icon_resource_id": 51,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 71
+  },
+  {
+    "command": "cm_RightDirBranchSel",
+    "command_id": 2048,
+    "description": "Right: Branch view, only selected",
+    "icon_index": 50,
+    "icon_resource_id": 51,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 72
+  },
+  {
+    "command": "cm_RightThumbs",
+    "command_id": 169,
+    "description": "Right: Thumbnail view",
+    "icon_index": 26,
+    "icon_resource_id": 27,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 73
+  },
+  {
+    "command": "cm_RightCustomViewMenu",
+    "command_id": 170,
+    "description": "Right: Custom view menu",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 74
+  },
+  {
+    "command": "cm_RightViewModeList",
+    "command_id": 233,
+    "description": "Right: View mode menu",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Right",
+    "parameterized": false,
+    "source_line": 75
+  },
+  {
+    "command": "cm_List",
+    "command_id": 903,
+    "description": "View with Lister",
+    "icon_index": 27,
+    "icon_resource_id": 28,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 78
+  },
+  {
+    "command": "cm_ListInternalOnly",
+    "command_id": 1006,
+    "description": "Lister without plugins/multimedia, single file",
+    "icon_index": 27,
+    "icon_resource_id": 28,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 79
+  },
+  {
+    "command": "cm_ListInternalMulti",
+    "command_id": 2933,
+    "description": "Lister without plugins/multimedia, selected",
+    "icon_index": 27,
+    "icon_resource_id": 28,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 80
+  },
+  {
+    "command": "cm_ListOnly",
+    "command_id": 2934,
+    "description": "Lister with plugins/multimedia, single file",
+    "icon_index": 27,
+    "icon_resource_id": 28,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 81
+  },
+  {
+    "command": "cm_ListMulti",
+    "command_id": 2935,
+    "description": "Lister with plugins/multimedia, selected",
+    "icon_index": 27,
+    "icon_resource_id": 28,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 82
+  },
+  {
+    "command": "cm_ListExternal",
+    "command_id": 3026,
+    "description": "Use external file viewer",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 83
+  },
+  {
+    "command": "cm_Edit",
+    "command_id": 904,
+    "description": "Edit (Notepad)",
+    "icon_index": 28,
+    "icon_resource_id": 29,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 84
+  },
+  {
+    "command": "cm_EditNewFile",
+    "command_id": 2931,
+    "description": "Create+Open new text file",
+    "icon_index": 28,
+    "icon_resource_id": 29,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 85
+  },
+  {
+    "command": "cm_EditFileMenu",
+    "command_id": 2943,
+    "description": "Show 'New' menu from context menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 86
+  },
+  {
+    "command": "cm_EditExistingFile",
+    "command_id": 2932,
+    "description": "Edit file under cursor (Shift ignored)",
+    "icon_index": 28,
+    "icon_resource_id": 29,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 87
+  },
+  {
+    "command": "cm_Copy",
+    "command_id": 905,
+    "description": "Copy files",
+    "icon_index": 62,
+    "icon_resource_id": 63,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 88
+  },
+  {
+    "command": "cm_CopySamePanel",
+    "command_id": 3100,
+    "description": "Copy within panel",
+    "icon_index": 62,
+    "icon_resource_id": 63,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 89
+  },
+  {
+    "command": "cm_CopyOtherPanel",
+    "command_id": 3101,
+    "description": "Copy to other",
+    "icon_index": 62,
+    "icon_resource_id": 63,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 90
+  },
+  {
+    "command": "cm_RenMov",
+    "command_id": 906,
+    "description": "Rename/Move files",
+    "icon_index": 63,
+    "icon_resource_id": 64,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 91
+  },
+  {
+    "command": "cm_MkDir",
+    "command_id": 907,
+    "description": "Make directory",
+    "icon_index": 29,
+    "icon_resource_id": 30,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 92
+  },
+  {
+    "command": "cm_MkDirOther",
+    "command_id": 911,
+    "description": "Make directory in target panel",
+    "icon_index": 29,
+    "icon_resource_id": 30,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 93
+  },
+  {
+    "command": "cm_Delete",
+    "command_id": 908,
+    "description": "Delete files",
+    "icon_index": 64,
+    "icon_resource_id": 65,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 94
+  },
+  {
+    "command": "cm_TestArchive",
+    "command_id": 518,
+    "description": "Test selected archives",
+    "icon_index": 60,
+    "icon_resource_id": 61,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 95
+  },
+  {
+    "command": "cm_PackFiles",
+    "command_id": 508,
+    "description": "Pack files",
+    "icon_index": 30,
+    "icon_resource_id": 31,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 96
+  },
+  {
+    "command": "cm_CopyToArchive",
+    "command_id": 2955,
+    "description": "Pack files (copy)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 97
+  },
+  {
+    "command": "cm_MoveToArchive",
+    "command_id": 2956,
+    "description": "Pack files (move)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 98
+  },
+  {
+    "command": "cm_UnpackFiles",
+    "command_id": 509,
+    "description": "Unpack all",
+    "icon_index": 31,
+    "icon_resource_id": 32,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 99
+  },
+  {
+    "command": "cm_RenameOnly",
+    "command_id": 1002,
+    "description": "Rename (Shift+F6)",
+    "icon_index": 32,
+    "icon_resource_id": 33,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 100
+  },
+  {
+    "command": "cm_RenameSingleFile",
+    "command_id": 1007,
+    "description": "Rename file under cursor",
+    "icon_index": 32,
+    "icon_resource_id": 33,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 101
+  },
+  {
+    "command": "cm_MoveOnly",
+    "command_id": 1005,
+    "description": "Move (F6)",
+    "icon_index": 63,
+    "icon_resource_id": 64,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 102
+  },
+  {
+    "command": "cm_Properties",
+    "command_id": 1003,
+    "description": "Properties dialog",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 103
+  },
+  {
+    "command": "cm_ModernShare",
+    "command_id": 1008,
+    "description": "Windows 10 modern share dialog",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 104
+  },
+  {
+    "command": "cm_CreateShortcut",
+    "command_id": 1004,
+    "description": "Create a shortcut",
+    "icon_index": 65,
+    "icon_resource_id": 66,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 105
+  },
+  {
+    "command": "cm_Return",
+    "command_id": 1001,
+    "description": "Simulate: Return pressed",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 106
+  },
+  {
+    "command": "cm_OpenAsUser",
+    "command_id": 2800,
+    "description": "Open program under cursor as different user",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 107
+  },
+  {
+    "command": "cm_Split",
+    "command_id": 560,
+    "description": "Split file into pieces",
+    "icon_index": 68,
+    "icon_resource_id": 69,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 108
+  },
+  {
+    "command": "cm_Combine",
+    "command_id": 561,
+    "description": "Combine partial files",
+    "icon_index": 69,
+    "icon_resource_id": 70,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 109
+  },
+  {
+    "command": "cm_Encode",
+    "command_id": 562,
+    "description": "Encode MIME/UUE/XXE",
+    "icon_index": 66,
+    "icon_resource_id": 67,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 110
+  },
+  {
+    "command": "cm_Decode",
+    "command_id": 563,
+    "description": "Decode MIME/UUE/XXE/BinHex",
+    "icon_index": 67,
+    "icon_resource_id": 68,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 111
+  },
+  {
+    "command": "cm_CRCcreate",
+    "command_id": 564,
+    "description": "Create CRC checksums",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 112
+  },
+  {
+    "command": "cm_CRCcheck",
+    "command_id": 565,
+    "description": "Verify CRC checksums",
+    "icon_index": 61,
+    "icon_resource_id": 62,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 113
+  },
+  {
+    "command": "cm_SetAttrib",
+    "command_id": 502,
+    "description": "Change attributes",
+    "icon_index": 33,
+    "icon_resource_id": 34,
+    "section": "File Operations",
+    "parameterized": false,
+    "source_line": 114
+  },
+  {
+    "command": "cm_Config",
+    "command_id": 490,
+    "description": "Conf: Layout (first page)",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 117
+  },
+  {
+    "command": "cm_LayoutConfig",
+    "command_id": 476,
+    "description": "Conf: Layout",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 118
+  },
+  {
+    "command": "cm_DisplayConfig",
+    "command_id": 486,
+    "description": "Conf: Display",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 119
+  },
+  {
+    "command": "cm_IconConfig",
+    "command_id": 477,
+    "description": "Conf: Icons",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 120
+  },
+  {
+    "command": "cm_FontConfig",
+    "command_id": 492,
+    "description": "Conf: Font",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 121
+  },
+  {
+    "command": "cm_ColorConfig",
+    "command_id": 494,
+    "description": "Conf: Colors",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 122
+  },
+  {
+    "command": "cm_ConfTabChange",
+    "command_id": 497,
+    "description": "Conf: Tabstops/Data formats",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 123
+  },
+  {
+    "command": "cm_DirTabsConfig",
+    "command_id": 488,
+    "description": "Conf: Folder tabs",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 124
+  },
+  {
+    "command": "cm_CustomColumnConfig",
+    "command_id": 483,
+    "description": "Conf: Custom columns",
+    "icon_index": 56,
+    "icon_resource_id": 57,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 125
+  },
+  {
+    "command": "cm_CustomColumnDlg",
+    "command_id": 2920,
+    "description": "Change current custom columns",
+    "icon_index": 56,
+    "icon_resource_id": 57,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 126
+  },
+  {
+    "command": "cm_ConfigViewModes",
+    "command_id": 2939,
+    "description": "Conf: View Modes",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 127
+  },
+  {
+    "command": "cm_ConfigViewModeSwitch",
+    "command_id": 2940,
+    "description": "Conf: Auto-switch view modes",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 128
+  },
+  {
+    "command": "cm_LanguageConfig",
+    "command_id": 499,
+    "description": "Conf: Language",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 129
+  },
+  {
+    "command": "cm_Config2",
+    "command_id": 516,
+    "description": "Conf: Operation",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 130
+  },
+  {
+    "command": "cm_EditConfig",
+    "command_id": 496,
+    "description": "Conf: Viewer/Editor",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 131
+  },
+  {
+    "command": "cm_ConfigLister",
+    "command_id": 3036,
+    "description": "Conf: Lister",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 132
+  },
+  {
+    "command": "cm_CopyConfig",
+    "command_id": 487,
+    "description": "Conf: Copy/Delete",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 133
+  },
+  {
+    "command": "cm_RefreshConfig",
+    "command_id": 478,
+    "description": "Conf: Refresh file lists",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 134
+  },
+  {
+    "command": "cm_QuickSearchConfig",
+    "command_id": 479,
+    "description": "Conf: Quick Search",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 135
+  },
+  {
+    "command": "cm_FtpConfig",
+    "command_id": 489,
+    "description": "Conf: FTP options",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 136
+  },
+  {
+    "command": "cm_PluginsConfig",
+    "command_id": 484,
+    "description": "Conf: Plugins",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 137
+  },
+  {
+    "command": "cm_ThumbnailsConfig",
+    "command_id": 482,
+    "description": "Conf: Thumbnails",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 138
+  },
+  {
+    "command": "cm_LogConfig",
+    "command_id": 481,
+    "description": "Conf: Log file",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 139
+  },
+  {
+    "command": "cm_IgnoreConfig",
+    "command_id": 480,
+    "description": "Conf: Ignore list",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 140
+  },
+  {
+    "command": "cm_HistoryConfig",
+    "command_id": 475,
+    "description": "Conf: History",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 141
+  },
+  {
+    "command": "cm_PackerConfig",
+    "command_id": 491,
+    "description": "Conf: Packer",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 142
+  },
+  {
+    "command": "cm_ZipPackerConfig",
+    "command_id": 485,
+    "description": "Conf: ZIP packer",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 143
+  },
+  {
+    "command": "cm_7ZipPackerConfig",
+    "command_id": 474,
+    "description": "Conf: 7-ZIP packer",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 144
+  },
+  {
+    "command": "cm_Confirmation",
+    "command_id": 495,
+    "description": "Conf: Misc, Confirmation",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 145
+  },
+  {
+    "command": "cm_ConfigSavePos",
+    "command_id": 493,
+    "description": "Conf: Save position",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 146
+  },
+  {
+    "command": "cm_ButtonConfig",
+    "command_id": 498,
+    "description": "Conf: Button bar",
+    "icon_index": 14,
+    "icon_resource_id": 15,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 147
+  },
+  {
+    "command": "cm_ButtonConfig2",
+    "command_id": 583,
+    "description": "Conf: Button bar 2 (vertical)",
+    "icon_index": 14,
+    "icon_resource_id": 15,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 148
+  },
+  {
+    "command": "cm_ConfigSaveSettings",
+    "command_id": 580,
+    "description": "Save current paths etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 149
+  },
+  {
+    "command": "cm_ConfigChangeIniFiles",
+    "command_id": 581,
+    "description": "Open ini files in notepad",
+    "icon_index": 28,
+    "icon_resource_id": 29,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 150
+  },
+  {
+    "command": "cm_ConfigSaveDirHistory",
+    "command_id": 582,
+    "description": "Save directory history",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 151
+  },
+  {
+    "command": "cm_ChangeStartMenu",
+    "command_id": 700,
+    "description": "Change Start menu",
+    "icon_index": 34,
+    "icon_resource_id": 35,
+    "section": "Configuration",
+    "parameterized": false,
+    "source_line": 152
+  },
+  {
+    "command": "cm_NetConnect",
+    "command_id": 512,
+    "description": "Network connections",
+    "icon_index": 53,
+    "icon_resource_id": 54,
+    "section": "Network",
+    "parameterized": false,
+    "source_line": 155
+  },
+  {
+    "command": "cm_NetDisconnect",
+    "command_id": 513,
+    "description": "Disconnect network drives",
+    "icon_index": 54,
+    "icon_resource_id": 55,
+    "section": "Network",
+    "parameterized": false,
+    "source_line": 156
+  },
+  {
+    "command": "cm_NetShareDir",
+    "command_id": 514,
+    "description": "Share directory",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Network",
+    "parameterized": false,
+    "source_line": 157
+  },
+  {
+    "command": "cm_NetUnshareDir",
+    "command_id": 515,
+    "description": "Unshare directory",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Network",
+    "parameterized": false,
+    "source_line": 158
+  },
+  {
+    "command": "cm_AdministerServer",
+    "command_id": 2204,
+    "description": "Connect to admin share to open \\\\server\\c$ etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Network",
+    "parameterized": false,
+    "source_line": 159
+  },
+  {
+    "command": "cm_ShowFileUser",
+    "command_id": 2203,
+    "description": "Which remote user has opened a local file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Network",
+    "parameterized": false,
+    "source_line": 160
+  },
+  {
+    "command": "cm_GetFileSpace",
+    "command_id": 503,
+    "description": "Calculate space",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 163
+  },
+  {
+    "command": "cm_VolumeId",
+    "command_id": 505,
+    "description": "Volume label",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 164
+  },
+  {
+    "command": "cm_VersionInfo",
+    "command_id": 510,
+    "description": "Version information",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 165
+  },
+  {
+    "command": "cm_ExecuteDOS",
+    "command_id": 511,
+    "description": "Open command prompt window",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 166
+  },
+  {
+    "command": "cm_CompareDirs",
+    "command_id": 533,
+    "description": "Compare dirs",
+    "icon_index": 35,
+    "icon_resource_id": 36,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 167
+  },
+  {
+    "command": "cm_CompareDirsWithSubdirs",
+    "command_id": 536,
+    "description": "Also mark subdirs not present in other dir",
+    "icon_index": 35,
+    "icon_resource_id": 36,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 168
+  },
+  {
+    "command": "cm_ContextMenu",
+    "command_id": 2500,
+    "description": "Show context menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 169
+  },
+  {
+    "command": "cm_DriveContextMenu",
+    "command_id": 3020,
+    "description": "Show drive context menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 170
+  },
+  {
+    "command": "cm_ContextMenuInternal",
+    "command_id": 2927,
+    "description": "Show context menu for internal associations",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 171
+  },
+  {
+    "command": "cm_ContextMenuInternalCursor",
+    "command_id": 2928,
+    "description": "Internal context menu for file under cursor",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 172
+  },
+  {
+    "command": "cm_ShowRemoteMenu",
+    "command_id": 2930,
+    "description": "Context menu for Media Center remote control Play/Pause",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 173
+  },
+  {
+    "command": "cm_SyncChangeDir",
+    "command_id": 2600,
+    "description": "Synchronous directory changing in both windows",
+    "icon_index": 75,
+    "icon_resource_id": 76,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 174
+  },
+  {
+    "command": "cm_EditComment",
+    "command_id": 2700,
+    "description": "Edit file comment",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 175
+  },
+  {
+    "command": "cm_FocusLeft",
+    "command_id": 4001,
+    "description": "Focus on left file list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 176
+  },
+  {
+    "command": "cm_FocusRight",
+    "command_id": 4002,
+    "description": "Focus on right file list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 177
+  },
+  {
+    "command": "cm_FocusSrc",
+    "command_id": 4005,
+    "description": "Focus on source file list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 178
+  },
+  {
+    "command": "cm_FocusTrg",
+    "command_id": 4006,
+    "description": "Focus on target file list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 179
+  },
+  {
+    "command": "cm_FocusCmdLine",
+    "command_id": 4003,
+    "description": "Focus on command line",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 180
+  },
+  {
+    "command": "cm_FocusButtonBar",
+    "command_id": 4004,
+    "description": "Focus on button bar",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 181
+  },
+  {
+    "command": "cm_FocusLeftTree",
+    "command_id": 4007,
+    "description": "Focus on left separate tree",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 182
+  },
+  {
+    "command": "cm_FocusRightTree",
+    "command_id": 4008,
+    "description": "Focus on right separate tree",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 183
+  },
+  {
+    "command": "cm_FocusSrcTree",
+    "command_id": 4009,
+    "description": "Focus on source separate tree",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 184
+  },
+  {
+    "command": "cm_FocusTrgTree",
+    "command_id": 4010,
+    "description": "Focus on target separate tree",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 185
+  },
+  {
+    "command": "cm_FocusMainMenu",
+    "command_id": 4011,
+    "description": "Focus on main menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 186
+  },
+  {
+    "command": "cm_FocusButtonBarVertical",
+    "command_id": 4012,
+    "description": "Focus on vertical button bar",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 187
+  },
+  {
+    "command": "cm_CountDirContent",
+    "command_id": 2014,
+    "description": "Calculate space occupied by subdirs in current dir",
+    "icon_index": 36,
+    "icon_resource_id": 37,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 188
+  },
+  {
+    "command": "cm_UnloadPlugins",
+    "command_id": 2913,
+    "description": "Unload all plugins",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 189
+  },
+  {
+    "command": "cm_DirMatch",
+    "command_id": 534,
+    "description": "Mark newer",
+    "icon_index": 35,
+    "icon_resource_id": 36,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 190
+  },
+  {
+    "command": "cm_Exchange",
+    "command_id": 531,
+    "description": "Swap panels",
+    "icon_index": 37,
+    "icon_resource_id": 38,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 191
+  },
+  {
+    "command": "cm_MatchSrc",
+    "command_id": 532,
+    "description": "target=Source",
+    "icon_index": 86,
+    "icon_resource_id": 87,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 192
+  },
+  {
+    "command": "cm_ReloadSelThumbs",
+    "command_id": 2918,
+    "description": "Re-load selected thumbnails",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 193
+  },
+  {
+    "command": "cm_ReloadBarIcons",
+    "command_id": 2945,
+    "description": "Force reload icons in button bars and main menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 194
+  },
+  {
+    "command": "cm_ReloadFileIcons",
+    "command_id": 2958,
+    "description": "Re-load all file list icons and overlays",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Misc",
+    "parameterized": false,
+    "source_line": 195
+  },
+  {
+    "command": "cm_DirectCableConnect",
+    "command_id": 2300,
+    "description": "Connect to other PC by cable",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Parallel Port",
+    "parameterized": false,
+    "source_line": 198
+  },
+  {
+    "command": "cm_NTinstallDriver",
+    "command_id": 2301,
+    "description": "Install parallel port driver on Windows NT..11",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Parallel Port",
+    "parameterized": false,
+    "source_line": 199
+  },
+  {
+    "command": "cm_NTremoveDriver",
+    "command_id": 2302,
+    "description": "Remove parallel port driver on Windows NT..11",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Parallel Port",
+    "parameterized": false,
+    "source_line": 200
+  },
+  {
+    "command": "cm_PrintDir",
+    "command_id": 2027,
+    "description": "Print current directory (with preview)",
+    "icon_index": 38,
+    "icon_resource_id": 39,
+    "section": "Print",
+    "parameterized": false,
+    "source_line": 203
+  },
+  {
+    "command": "cm_PrintDirSub",
+    "command_id": 2028,
+    "description": "Print dir with subdirs",
+    "icon_index": 38,
+    "icon_resource_id": 39,
+    "section": "Print",
+    "parameterized": false,
+    "source_line": 204
+  },
+  {
+    "command": "cm_PrintFile",
+    "command_id": 504,
+    "description": "Print file",
+    "icon_index": 38,
+    "icon_resource_id": 39,
+    "section": "Print",
+    "parameterized": false,
+    "source_line": 205
+  },
+  {
+    "command": "cm_SpreadSelection",
+    "command_id": 521,
+    "description": "Select group",
+    "icon_index": 39,
+    "icon_resource_id": 40,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 208
+  },
+  {
+    "command": "cm_SpreadSelectionCurrentExt",
+    "command_id": 546,
+    "description": "Select group, pre-load extension under cursor",
+    "icon_index": 39,
+    "icon_resource_id": 40,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 209
+  },
+  {
+    "command": "cm_SelectBoth",
+    "command_id": 3311,
+    "description": "Select group: files+folders",
+    "icon_index": 72,
+    "icon_resource_id": 73,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 210
+  },
+  {
+    "command": "cm_SelectFiles",
+    "command_id": 3312,
+    "description": "Select group: just files",
+    "icon_index": 70,
+    "icon_resource_id": 71,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 211
+  },
+  {
+    "command": "cm_SelectFolders",
+    "command_id": 3313,
+    "description": "Select group: just folders",
+    "icon_index": 71,
+    "icon_resource_id": 72,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 212
+  },
+  {
+    "command": "cm_ShrinkSelection",
+    "command_id": 522,
+    "description": "Unselect group",
+    "icon_index": 40,
+    "icon_resource_id": 41,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 213
+  },
+  {
+    "command": "cm_ShrinkSelectionCurrentExt",
+    "command_id": 547,
+    "description": "Unselect group, pre-load extension under cursor",
+    "icon_index": 40,
+    "icon_resource_id": 41,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 214
+  },
+  {
+    "command": "cm_ClearFiles",
+    "command_id": 3314,
+    "description": "Unselect group: just files",
+    "icon_index": 40,
+    "icon_resource_id": 41,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 215
+  },
+  {
+    "command": "cm_ClearFolders",
+    "command_id": 3315,
+    "description": "Unselect group: just folders",
+    "icon_index": 40,
+    "icon_resource_id": 41,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 216
+  },
+  {
+    "command": "cm_ClearSelCfg",
+    "command_id": 3316,
+    "description": "Unselect group (files or both, as configured)",
+    "icon_index": 40,
+    "icon_resource_id": 41,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 217
+  },
+  {
+    "command": "cm_SelectAll",
+    "command_id": 523,
+    "description": "Select all (files or both, as configured)",
+    "icon_index": 44,
+    "icon_resource_id": 45,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 218
+  },
+  {
+    "command": "cm_SelectAllBoth",
+    "command_id": 3301,
+    "description": "Select both files+folders",
+    "icon_index": 44,
+    "icon_resource_id": 45,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 219
+  },
+  {
+    "command": "cm_SelectAllFiles",
+    "command_id": 3302,
+    "description": "Select all files",
+    "icon_index": 44,
+    "icon_resource_id": 45,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 220
+  },
+  {
+    "command": "cm_SelectAllFolders",
+    "command_id": 3303,
+    "description": "Select all folders",
+    "icon_index": 44,
+    "icon_resource_id": 45,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 221
+  },
+  {
+    "command": "cm_ClearAll",
+    "command_id": 524,
+    "description": "Unselect all (files+folders)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 222
+  },
+  {
+    "command": "cm_ClearAllFiles",
+    "command_id": 3304,
+    "description": "Unselect all files",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 223
+  },
+  {
+    "command": "cm_ClearAllFolders",
+    "command_id": 3305,
+    "description": "Unselect all folders",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 224
+  },
+  {
+    "command": "cm_ClearAllCfg",
+    "command_id": 3306,
+    "description": "Unselect all (files or both, as configured)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 225
+  },
+  {
+    "command": "cm_ExchangeSelection",
+    "command_id": 525,
+    "description": "Invert selection",
+    "icon_index": 11,
+    "icon_resource_id": 12,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 226
+  },
+  {
+    "command": "cm_ExchangeSelBoth",
+    "command_id": 3321,
+    "description": "Invert selection (files+folders)",
+    "icon_index": 11,
+    "icon_resource_id": 12,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 227
+  },
+  {
+    "command": "cm_ExchangeSelFiles",
+    "command_id": 3322,
+    "description": "Invert selection (files)",
+    "icon_index": 11,
+    "icon_resource_id": 12,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 228
+  },
+  {
+    "command": "cm_ExchangeSelFolders",
+    "command_id": 3323,
+    "description": "Invert selection (folders)",
+    "icon_index": 11,
+    "icon_resource_id": 12,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 229
+  },
+  {
+    "command": "cm_SelectCurrentExtension",
+    "command_id": 527,
+    "description": "Select all files with same ext.",
+    "icon_index": 41,
+    "icon_resource_id": 42,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 230
+  },
+  {
+    "command": "cm_UnselectCurrentExtension",
+    "command_id": 528,
+    "description": "Unselect all files with same ext.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 231
+  },
+  {
+    "command": "cm_SelectCurrentName",
+    "command_id": 541,
+    "description": "Select all files with same name",
+    "icon_index": 44,
+    "icon_resource_id": 45,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 232
+  },
+  {
+    "command": "cm_UnselectCurrentName",
+    "command_id": 542,
+    "description": "Unselect all files with same name",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 233
+  },
+  {
+    "command": "cm_SelectCurrentNameExt",
+    "command_id": 543,
+    "description": "Select all files with same name+ext.",
+    "icon_index": 44,
+    "icon_resource_id": 45,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 234
+  },
+  {
+    "command": "cm_UnselectCurrentNameExt",
+    "command_id": 544,
+    "description": "Unselect all files with same name+ext.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 235
+  },
+  {
+    "command": "cm_SelectCurrentPath",
+    "command_id": 537,
+    "description": "Select all in same path (for branch view+search)",
+    "icon_index": 72,
+    "icon_resource_id": 73,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 236
+  },
+  {
+    "command": "cm_UnselectCurrentPath",
+    "command_id": 538,
+    "description": "Unselect all in same path",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 237
+  },
+  {
+    "command": "cm_RestoreSelection",
+    "command_id": 529,
+    "description": "Selection before last operation",
+    "icon_index": 42,
+    "icon_resource_id": 43,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 238
+  },
+  {
+    "command": "cm_SaveSelection",
+    "command_id": 530,
+    "description": "Temporarily save selection",
+    "icon_index": 43,
+    "icon_resource_id": 44,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 239
+  },
+  {
+    "command": "cm_SaveSelectionToFile",
+    "command_id": 2031,
+    "description": "Save file selection to file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 240
+  },
+  {
+    "command": "cm_SaveSelectionToFileA",
+    "command_id": 2041,
+    "description": "Save file selection to file (ANSI)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 241
+  },
+  {
+    "command": "cm_SaveSelectionToFileW",
+    "command_id": 2042,
+    "description": "Save file selection to file (Unicode)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 242
+  },
+  {
+    "command": "cm_SaveDetailsToFile",
+    "command_id": 2039,
+    "description": "Save all shown columns to file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 243
+  },
+  {
+    "command": "cm_SaveDetailsToFileA",
+    "command_id": 2043,
+    "description": "Save all shown columns to file (ANSI)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 244
+  },
+  {
+    "command": "cm_SaveDetailsToFileW",
+    "command_id": 2044,
+    "description": "Save all shown columns to file (Unicode)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 245
+  },
+  {
+    "command": "cm_SaveHdrDetailsToFile",
+    "command_id": 2093,
+    "description": "Save all shown columns to file, with headers",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 246
+  },
+  {
+    "command": "cm_SaveHdrDetailsToFileA",
+    "command_id": 2094,
+    "description": "Save all shown columns to file, with headers (ANSI)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 247
+  },
+  {
+    "command": "cm_SaveHdrDetailsToFileW",
+    "command_id": 2095,
+    "description": "Save all shown columns to file, with headers (Unicode)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 248
+  },
+  {
+    "command": "cm_LoadSelectionFromFile",
+    "command_id": 2032,
+    "description": "Read file selection from file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 249
+  },
+  {
+    "command": "cm_LoadSelectionFromClip",
+    "command_id": 2033,
+    "description": "Read file selection from clipboard",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 250
+  },
+  {
+    "command": "cm_Select",
+    "command_id": 2936,
+    "description": "Select file under cursor, go to next",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 251
+  },
+  {
+    "command": "cm_UnSelect",
+    "command_id": 2937,
+    "description": "Remove selection of file, go to next",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 252
+  },
+  {
+    "command": "cm_Reverse",
+    "command_id": 2938,
+    "description": "Reverse selection of file, go to next",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Mark",
+    "parameterized": false,
+    "source_line": 253
+  },
+  {
+    "command": "cm_EditPermissionInfo",
+    "command_id": 2200,
+    "description": "Permissions dialog (NTFS)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Security",
+    "parameterized": false,
+    "source_line": 256
+  },
+  {
+    "command": "cm_EditAuditInfo",
+    "command_id": 2201,
+    "description": "File auditing (NTFS)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Security",
+    "parameterized": false,
+    "source_line": 257
+  },
+  {
+    "command": "cm_EditOwnerInfo",
+    "command_id": 2202,
+    "description": "Take ownership (NTFS)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Security",
+    "parameterized": false,
+    "source_line": 258
+  },
+  {
+    "command": "cm_CutToClipboard",
+    "command_id": 2007,
+    "description": "Cut selected files to clipboard",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 261
+  },
+  {
+    "command": "cm_CopyToClipboard",
+    "command_id": 2008,
+    "description": "Copy selected files to clipboard",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 262
+  },
+  {
+    "command": "cm_PasteFromClipboard",
+    "command_id": 2009,
+    "description": "Paste from clipboard to current dir",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 263
+  },
+  {
+    "command": "cm_CopyNamesToClip",
+    "command_id": 2017,
+    "description": "Copy filenames to clipboard",
+    "icon_index": 45,
+    "icon_resource_id": 46,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 264
+  },
+  {
+    "command": "cm_CopyFullNamesToClip",
+    "command_id": 2018,
+    "description": "Copy names with full path",
+    "icon_index": 45,
+    "icon_resource_id": 46,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 265
+  },
+  {
+    "command": "cm_CopyNetNamesToClip",
+    "command_id": 2021,
+    "description": "Copy names with UNC path",
+    "icon_index": 45,
+    "icon_resource_id": 46,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 266
+  },
+  {
+    "command": "cm_CopyPathOfFilesToClip",
+    "command_id": 3035,
+    "description": "Copy path name of each file to clipboard",
+    "icon_index": 45,
+    "icon_resource_id": 46,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 267
+  },
+  {
+    "command": "cm_CopySrcPathToClip",
+    "command_id": 2029,
+    "description": "Copy source path to clipboard",
+    "icon_index": 45,
+    "icon_resource_id": 46,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 268
+  },
+  {
+    "command": "cm_CopyTrgPathToClip",
+    "command_id": 2030,
+    "description": "Copy target path to clipboard",
+    "icon_index": 45,
+    "icon_resource_id": 46,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 269
+  },
+  {
+    "command": "cm_CopyFileDetailsToClip",
+    "command_id": 2036,
+    "description": "Copy all shown columns",
+    "icon_index": 59,
+    "icon_resource_id": 60,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 270
+  },
+  {
+    "command": "cm_CopyFpFileDetailsToClip",
+    "command_id": 2037,
+    "description": "Copy all columns, with full path",
+    "icon_index": 59,
+    "icon_resource_id": 60,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 271
+  },
+  {
+    "command": "cm_CopyNetFileDetailsToClip",
+    "command_id": 2038,
+    "description": "Copy all columns, with UNC path",
+    "icon_index": 59,
+    "icon_resource_id": 60,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 272
+  },
+  {
+    "command": "cm_CopyHdrFileDetailsToClip",
+    "command_id": 2090,
+    "description": "Copy all shown columns, with headers",
+    "icon_index": 59,
+    "icon_resource_id": 60,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 273
+  },
+  {
+    "command": "cm_CopyHdrFpFileDetailsToClip",
+    "command_id": 2091,
+    "description": "Copy all columns, with headers+full path",
+    "icon_index": 59,
+    "icon_resource_id": 60,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 274
+  },
+  {
+    "command": "cm_CopyHdrNetFileDetailsToClip",
+    "command_id": 2092,
+    "description": "Copy all columns, with headers+UNC path",
+    "icon_index": 59,
+    "icon_resource_id": 60,
+    "section": "Clipboard",
+    "parameterized": false,
+    "source_line": 275
+  },
+  {
+    "command": "cm_FtpConnect",
+    "command_id": 550,
+    "description": "Connect to FTP",
+    "icon_index": 16,
+    "icon_resource_id": 17,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 278
+  },
+  {
+    "command": "cm_FtpNew",
+    "command_id": 551,
+    "description": "New FTP connection",
+    "icon_index": 17,
+    "icon_resource_id": 18,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 279
+  },
+  {
+    "command": "cm_FtpDisconnect",
+    "command_id": 552,
+    "description": "Disconnect from FTP",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 280
+  },
+  {
+    "command": "cm_FtpHiddenFiles",
+    "command_id": 553,
+    "description": "Show hidden FTP files",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 281
+  },
+  {
+    "command": "cm_FtpAbort",
+    "command_id": 554,
+    "description": "Abort current FTP command",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 282
+  },
+  {
+    "command": "cm_FtpResumeDownload",
+    "command_id": 555,
+    "description": "Resume aborted download",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 283
+  },
+  {
+    "command": "cm_FtpSelectTransferMode",
+    "command_id": 556,
+    "description": "Select Binary, ASCII or Auto mode",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 284
+  },
+  {
+    "command": "cm_FtpAddToList",
+    "command_id": 557,
+    "description": "Add selected files to download list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 285
+  },
+  {
+    "command": "cm_FtpDownloadList",
+    "command_id": 558,
+    "description": "Download files in download list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "FTP",
+    "parameterized": false,
+    "source_line": 286
+  },
+  {
+    "command": "cm_GoToPreviousDir",
+    "command_id": 570,
+    "description": "Go back",
+    "icon_index": 18,
+    "icon_resource_id": 19,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 289
+  },
+  {
+    "command": "cm_GoToNextDir",
+    "command_id": 571,
+    "description": "Go forward",
+    "icon_index": 19,
+    "icon_resource_id": 20,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 290
+  },
+  {
+    "command": "cm_DirectoryHistory",
+    "command_id": 572,
+    "description": "History list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 291
+  },
+  {
+    "command": "cm_DirectoryHistoryNoThinning",
+    "command_id": 575,
+    "description": "History list, unfiltered",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 292
+  },
+  {
+    "command": "cm_GoToPreviousLocalDir",
+    "command_id": 573,
+    "description": "Go back, no ftp",
+    "icon_index": 18,
+    "icon_resource_id": 19,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 293
+  },
+  {
+    "command": "cm_GoToNextLocalDir",
+    "command_id": 574,
+    "description": "Go forward, no ftp",
+    "icon_index": 19,
+    "icon_resource_id": 20,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 294
+  },
+  {
+    "command": "cm_DirectoryHotlist",
+    "command_id": 526,
+    "description": "Directory popup menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 295
+  },
+  {
+    "command": "cm_GoToRoot",
+    "command_id": 2001,
+    "description": "Go to root directory",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 296
+  },
+  {
+    "command": "cm_GoToParent",
+    "command_id": 2002,
+    "description": "Go to parent directory",
+    "icon_index": 15,
+    "icon_resource_id": 16,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 297
+  },
+  {
+    "command": "cm_GoToDir",
+    "command_id": 2003,
+    "description": "Open dir or zip under cursor",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 298
+  },
+  {
+    "command": "cm_OpenDesktop",
+    "command_id": 2121,
+    "description": "Desktop folder",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 299
+  },
+  {
+    "command": "cm_OpenDrives",
+    "command_id": 2122,
+    "description": "My computer",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 300
+  },
+  {
+    "command": "cm_OpenControls",
+    "command_id": 2123,
+    "description": "Control panel",
+    "icon_index": 20,
+    "icon_resource_id": 21,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 301
+  },
+  {
+    "command": "cm_OpenFonts",
+    "command_id": 2124,
+    "description": "Fonts folder",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 302
+  },
+  {
+    "command": "cm_OpenNetwork",
+    "command_id": 2125,
+    "description": "Network neighborhood",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 303
+  },
+  {
+    "command": "cm_OpenPrinters",
+    "command_id": 2126,
+    "description": "Printers folder",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 304
+  },
+  {
+    "command": "cm_OpenRecycled",
+    "command_id": 2127,
+    "description": "Recycle bin",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 305
+  },
+  {
+    "command": "cm_CDtree",
+    "command_id": 500,
+    "description": "Popup directory tree",
+    "icon_index": 1,
+    "icon_resource_id": 2,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 306
+  },
+  {
+    "command": "cm_TransferLeft",
+    "command_id": 2024,
+    "description": "Transfer dir under cursor to left window",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 307
+  },
+  {
+    "command": "cm_TransferRight",
+    "command_id": 2025,
+    "description": "Transfer dir under cursor to right window",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 308
+  },
+  {
+    "command": "cm_EditPath",
+    "command_id": 2912,
+    "description": "Edit path field above file list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 309
+  },
+  {
+    "command": "cm_GoToFirstEntry",
+    "command_id": 2049,
+    "description": "Place cursor on first folder or file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 310
+  },
+  {
+    "command": "cm_GoToFirstFile",
+    "command_id": 2050,
+    "description": "Place cursor on first file in list",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 311
+  },
+  {
+    "command": "cm_GoToNextDrive",
+    "command_id": 2051,
+    "description": "Go one drive up (C->D)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 312
+  },
+  {
+    "command": "cm_GoToPreviousDrive",
+    "command_id": 2052,
+    "description": "Go one drive down",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 313
+  },
+  {
+    "command": "cm_GoToNextSelected",
+    "command_id": 2053,
+    "description": "Go to next selected file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 314
+  },
+  {
+    "command": "cm_GoToPrevSelected",
+    "command_id": 2054,
+    "description": "Go to previous selected file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 315
+  },
+  {
+    "command": "cm_GoToNext",
+    "command_id": 2055,
+    "description": "Go to next file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 316
+  },
+  {
+    "command": "cm_GoToPrev",
+    "command_id": 2056,
+    "description": "Go to previous file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 317
+  },
+  {
+    "command": "cm_GoToLast",
+    "command_id": 2057,
+    "description": "Go to last file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 318
+  },
+  {
+    "command": "cm_GoToDriveA",
+    "command_id": 2061,
+    "description": "Switch to drive A",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 319
+  },
+  {
+    "command": "cm_GoToDriveC",
+    "command_id": 2063,
+    "description": "Switch to drive C",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 320
+  },
+  {
+    "command": "cm_GoToDriveD",
+    "command_id": 2064,
+    "description": "Switch to drive D",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 321
+  },
+  {
+    "command": "cm_GoToDriveE",
+    "command_id": 2065,
+    "description": "Switch to drive E",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 322
+  },
+  {
+    "command": "cm_GoToDriveF",
+    "command_id": 2066,
+    "description": "(etc, define your own if)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 323
+  },
+  {
+    "command": "cm_GoToDriveZ",
+    "command_id": 2086,
+    "description": "(you need more drives)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 324
+  },
+  {
+    "command": "cm_OpenDriveByIndex",
+    "command_id": 3025,
+    "description": "Open 1st, 2nd etc. displayed drive (in button bar or alternatively in combobox)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Navigation",
+    "parameterized": false,
+    "source_line": 325
+  },
+  {
+    "command": "cm_HelpIndex",
+    "command_id": 610,
+    "description": "Help index",
+    "icon_index": 55,
+    "icon_resource_id": 56,
+    "section": "Help",
+    "parameterized": false,
+    "source_line": 328
+  },
+  {
+    "command": "cm_Keyboard",
+    "command_id": 620,
+    "description": "Keyboard help",
+    "icon_index": 55,
+    "icon_resource_id": 56,
+    "section": "Help",
+    "parameterized": false,
+    "source_line": 329
+  },
+  {
+    "command": "cm_Register",
+    "command_id": 630,
+    "description": "Registration info",
+    "icon_index": 55,
+    "icon_resource_id": 56,
+    "section": "Help",
+    "parameterized": false,
+    "source_line": 330
+  },
+  {
+    "command": "cm_VisitHomepage",
+    "command_id": 640,
+    "description": "Visit https://www.ghisler.com/",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Help",
+    "parameterized": false,
+    "source_line": 331
+  },
+  {
+    "command": "cm_CheckForUpdates",
+    "command_id": 650,
+    "description": "Check for new versions",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Help",
+    "parameterized": false,
+    "source_line": 332
+  },
+  {
+    "command": "cm_About",
+    "command_id": 690,
+    "description": "Help/About Total Commander",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Help",
+    "parameterized": false,
+    "source_line": 333
+  },
+  {
+    "command": "cm_Exit",
+    "command_id": 24340,
+    "description": "Exit Total Commander",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Window",
+    "parameterized": false,
+    "source_line": 336
+  },
+  {
+    "command": "cm_Minimize",
+    "command_id": 2000,
+    "description": "Minimize Total Commander",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Window",
+    "parameterized": false,
+    "source_line": 337
+  },
+  {
+    "command": "cm_Maximize",
+    "command_id": 2015,
+    "description": "Maximize Total Commander",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Window",
+    "parameterized": false,
+    "source_line": 338
+  },
+  {
+    "command": "cm_Restore",
+    "command_id": 2016,
+    "description": "Restore normal size",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Window",
+    "parameterized": false,
+    "source_line": 339
+  },
+  {
+    "command": "cm_ClearCmdLine",
+    "command_id": 2004,
+    "description": "Clear command line",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Command Line",
+    "parameterized": false,
+    "source_line": 342
+  },
+  {
+    "command": "cm_NextCommand",
+    "command_id": 2005,
+    "description": "Next command line",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Command Line",
+    "parameterized": false,
+    "source_line": 343
+  },
+  {
+    "command": "cm_PrevCommand",
+    "command_id": 2006,
+    "description": "Previous command line",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Command Line",
+    "parameterized": false,
+    "source_line": 344
+  },
+  {
+    "command": "cm_AddPathToCmdline",
+    "command_id": 2019,
+    "description": "Copy path to command line",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Command Line",
+    "parameterized": false,
+    "source_line": 345
+  },
+  {
+    "command": "cm_AddFileNameToCmdline",
+    "command_id": 3021,
+    "description": "Copy file name only to command line",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Command Line",
+    "parameterized": false,
+    "source_line": 346
+  },
+  {
+    "command": "cm_AddPathAndFileNameToCmdline",
+    "command_id": 3022,
+    "description": "Copy path+file name to command line",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Command Line",
+    "parameterized": false,
+    "source_line": 347
+  },
+  {
+    "command": "cm_ShowCmdLineHistory",
+    "command_id": 3023,
+    "description": "Open/close command line history",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Command Line",
+    "parameterized": false,
+    "source_line": 348
+  },
+  {
+    "command": "cm_MultiRenameFiles",
+    "command_id": 2400,
+    "description": "Rename multiple files",
+    "icon_index": 46,
+    "icon_resource_id": 47,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 351
+  },
+  {
+    "command": "cm_SysInfo",
+    "command_id": 506,
+    "description": "System information",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 352
+  },
+  {
+    "command": "cm_OpenTransferManager",
+    "command_id": 559,
+    "description": "Background transfer manager",
+    "icon_index": 74,
+    "icon_resource_id": 75,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 353
+  },
+  {
+    "command": "cm_SearchFor",
+    "command_id": 501,
+    "description": "Search for",
+    "icon_index": 47,
+    "icon_resource_id": 48,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 354
+  },
+  {
+    "command": "cm_SearchForInCurDir",
+    "command_id": 517,
+    "description": "Search in directory under the cursor",
+    "icon_index": 47,
+    "icon_resource_id": 48,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 355
+  },
+  {
+    "command": "cm_SearchStandalone",
+    "command_id": 545,
+    "description": "Search in separate process",
+    "icon_index": 47,
+    "icon_resource_id": 48,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 356
+  },
+  {
+    "command": "cm_FileSync",
+    "command_id": 2020,
+    "description": "Synchronize directories",
+    "icon_index": 48,
+    "icon_resource_id": 49,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 357
+  },
+  {
+    "command": "cm_Associate",
+    "command_id": 507,
+    "description": "Associate",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 358
+  },
+  {
+    "command": "cm_InternalAssociate",
+    "command_id": 519,
+    "description": "Define internal associations",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 359
+  },
+  {
+    "command": "cm_CompareFilesByContent",
+    "command_id": 2022,
+    "description": "File comparison",
+    "icon_index": 49,
+    "icon_resource_id": 50,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 360
+  },
+  {
+    "command": "cm_IntCompareFilesByContent",
+    "command_id": 2040,
+    "description": "Use internal compare tool",
+    "icon_index": 49,
+    "icon_resource_id": 50,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 361
+  },
+  {
+    "command": "cm_CommandBrowser",
+    "command_id": 2924,
+    "description": "Browse internal commands",
+    "icon_index": 82,
+    "icon_resource_id": 83,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 362
+  },
+  {
+    "command": "cm_SeparateQuickView",
+    "command_id": 2941,
+    "description": "Separate quick view window",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 363
+  },
+  {
+    "command": "cm_SeparateQuickInternalOnly",
+    "command_id": 2942,
+    "description": "Separate quick view, no plugins",
+    "icon_index": 22,
+    "icon_resource_id": 23,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 364
+  },
+  {
+    "command": "cm_UpdateQuickView",
+    "command_id": 2946,
+    "description": "Reload file in current quick view",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tools",
+    "parameterized": false,
+    "source_line": 365
+  },
+  {
+    "command": "cm_VisButtonBar",
+    "command_id": 2901,
+    "description": "Show/hide button bar",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 368
+  },
+  {
+    "command": "cm_VisButtonBar2",
+    "command_id": 2944,
+    "description": "Show/hide vertical button bar",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 369
+  },
+  {
+    "command": "cm_VisDriveButtons",
+    "command_id": 2902,
+    "description": "Show/hide drive button bars",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 370
+  },
+  {
+    "command": "cm_VisTwoDriveButtons",
+    "command_id": 2903,
+    "description": "Show/hide two drive bars",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 371
+  },
+  {
+    "command": "cm_VisFlatDriveButtons",
+    "command_id": 2904,
+    "description": "Buttons: Flat/normal mode",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 372
+  },
+  {
+    "command": "cm_VisFlatInterface",
+    "command_id": 2905,
+    "description": "Interface: Flat/normal mode",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 373
+  },
+  {
+    "command": "cm_VisDriveCombo",
+    "command_id": 2906,
+    "description": "Show/hide drive combobox",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 374
+  },
+  {
+    "command": "cm_VisCurDir",
+    "command_id": 2907,
+    "description": "Show/hide current directory",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 375
+  },
+  {
+    "command": "cm_VisBreadCrumbs",
+    "command_id": 2926,
+    "description": "Show/hide Breadcrumb bar",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 376
+  },
+  {
+    "command": "cm_VisTabHeader",
+    "command_id": 2908,
+    "description": "Show/hide tab header (sorting)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 377
+  },
+  {
+    "command": "cm_VisStatusBar",
+    "command_id": 2909,
+    "description": "Show/hide status bar",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 378
+  },
+  {
+    "command": "cm_VisCmdLine",
+    "command_id": 2910,
+    "description": "Show/hide Command line",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 379
+  },
+  {
+    "command": "cm_VisKeyButtons",
+    "command_id": 2911,
+    "description": "Show/hide function key buttons",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 380
+  },
+  {
+    "command": "cm_ShowHint",
+    "command_id": 2914,
+    "description": "Show file tip window",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 381
+  },
+  {
+    "command": "cm_ShowQuickSearch",
+    "command_id": 2915,
+    "description": "Show name search window",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 382
+  },
+  {
+    "command": "cm_QuickSearch",
+    "command_id": 3018,
+    "description": "Show name search window, quick filter off",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 383
+  },
+  {
+    "command": "cm_QuickFilter",
+    "command_id": 3019,
+    "description": "Show name search window, quick filter on",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 384
+  },
+  {
+    "command": "cm_VerticalPanels",
+    "command_id": 305,
+    "description": "File windows above each other",
+    "icon_index": 23,
+    "icon_resource_id": 24,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 385
+  },
+  {
+    "command": "cm_SwitchLongNames",
+    "command_id": 2010,
+    "description": "Turn long names on and off",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 386
+  },
+  {
+    "command": "cm_RereadSource",
+    "command_id": 540,
+    "description": "Reread source",
+    "icon_index": 0,
+    "icon_resource_id": 1,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 387
+  },
+  {
+    "command": "cm_ShowOnlySelected",
+    "command_id": 2023,
+    "description": "Hide files which aren't selected",
+    "icon_index": 73,
+    "icon_resource_id": 74,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 388
+  },
+  {
+    "command": "cm_SwitchHidSys",
+    "command_id": 2011,
+    "description": "Turn hidden/system files on and off",
+    "icon_index": 79,
+    "icon_resource_id": 80,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 389
+  },
+  {
+    "command": "cm_SwitchHid",
+    "command_id": 3013,
+    "description": "Turn hidden files on and off",
+    "icon_index": 79,
+    "icon_resource_id": 80,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 390
+  },
+  {
+    "command": "cm_SwitchSys",
+    "command_id": 3014,
+    "description": "Turn system files on and off",
+    "icon_index": 79,
+    "icon_resource_id": 80,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 391
+  },
+  {
+    "command": "cm_Switch83Names",
+    "command_id": 2013,
+    "description": "Turn 8.3 names lowercase on/off",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 392
+  },
+  {
+    "command": "cm_SwitchDirSort",
+    "command_id": 2012,
+    "description": "Turn directory sorting by name on/off",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 393
+  },
+  {
+    "command": "cm_DirBranch",
+    "command_id": 2026,
+    "description": "Show all files in current dir and all subdirs",
+    "icon_index": 50,
+    "icon_resource_id": 51,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 394
+  },
+  {
+    "command": "cm_DirBranchSel",
+    "command_id": 2046,
+    "description": "Show selected files, and all in selected subdirs",
+    "icon_index": 50,
+    "icon_resource_id": 51,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 395
+  },
+  {
+    "command": "cm_50Percent",
+    "command_id": 909,
+    "description": "Window separator at 50%",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 396
+  },
+  {
+    "command": "cm_100Percent",
+    "command_id": 910,
+    "description": "Window separator at 100%",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 397
+  },
+  {
+    "command": "cm_VisDirTabs",
+    "command_id": 2916,
+    "description": "Show/hide folder tabs",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 398
+  },
+  {
+    "command": "cm_VisXPthemeBackground",
+    "command_id": 2923,
+    "description": "Show/hide XP theme background",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 399
+  },
+  {
+    "command": "cm_SwitchOverlayIcons",
+    "command_id": 2917,
+    "description": "Switch icon overlays on/off",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 400
+  },
+  {
+    "command": "cm_VisHistHotButtons",
+    "command_id": 2919,
+    "description": "Show/hide dir history+hotlist",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 401
+  },
+  {
+    "command": "cm_SwitchWatchDirs",
+    "command_id": 2921,
+    "description": "Enable/disable WatchDirs auto-refresh temporarily",
+    "icon_index": 80,
+    "icon_resource_id": 81,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 402
+  },
+  {
+    "command": "cm_SwitchIgnoreList",
+    "command_id": 2922,
+    "description": "Enable/disable ignore list file to not show file names",
+    "icon_index": 81,
+    "icon_resource_id": 82,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 403
+  },
+  {
+    "command": "cm_SwitchX64Redirection",
+    "command_id": 2925,
+    "description": "64-bit Windows: Redirect 32-bit system32 dir off/on",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 404
+  },
+  {
+    "command": "cm_SeparateTreeOff",
+    "command_id": 3200,
+    "description": "Disable separate tree panel",
+    "icon_index": 76,
+    "icon_resource_id": 77,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 405
+  },
+  {
+    "command": "cm_SeparateTree1",
+    "command_id": 3201,
+    "description": "One separate tree panel",
+    "icon_index": 77,
+    "icon_resource_id": 78,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 406
+  },
+  {
+    "command": "cm_SeparateTree2",
+    "command_id": 3202,
+    "description": "Two separate tree panels",
+    "icon_index": 78,
+    "icon_resource_id": 79,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 407
+  },
+  {
+    "command": "cm_SwitchSeparateTree",
+    "command_id": 3203,
+    "description": "Switch through tree panel options",
+    "icon_index": 51,
+    "icon_resource_id": 52,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 408
+  },
+  {
+    "command": "cm_ToggleSeparateTree1",
+    "command_id": 3204,
+    "description": "One separate tree panel on/off",
+    "icon_index": 77,
+    "icon_resource_id": 78,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 409
+  },
+  {
+    "command": "cm_ToggleSeparateTree2",
+    "command_id": 3205,
+    "description": "Two separate tree panels on/off",
+    "icon_index": 78,
+    "icon_resource_id": 79,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 410
+  },
+  {
+    "command": "cm_ChangeArchiveEncoding",
+    "command_id": 2948,
+    "description": "Show popup menu to change archive name encoding",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 411
+  },
+  {
+    "command": "cm_SwitchDarkMode",
+    "command_id": 2950,
+    "description": "Turn dark mode on and off",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 412
+  },
+  {
+    "command": "cm_EnableDarkMode",
+    "command_id": 2951,
+    "description": "Turn dark mode on",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 413
+  },
+  {
+    "command": "cm_DisableDarkMode",
+    "command_id": 2952,
+    "description": "Turn dark mode off",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 414
+  },
+  {
+    "command": "cm_SwitchColorsByFileType",
+    "command_id": 2957,
+    "description": "Enable/disable color filters",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 415
+  },
+  {
+    "command": "cm_SwitchFileTipWindows",
+    "command_id": 2959,
+    "description": "Enable/disable file tooltips",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 416
+  },
+  {
+    "command": "cm_ZoomIn",
+    "command_id": 2953,
+    "description": "Enlarge thumbnails (max 200%)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 417
+  },
+  {
+    "command": "cm_ZoomOut",
+    "command_id": 2954,
+    "description": "Make thumbnails smaller (min 10%)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View",
+    "parameterized": false,
+    "source_line": 418
+  },
+  {
+    "command": "cm_UserMenu1",
+    "command_id": 701,
+    "description": "Start first menu item in Start menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 421
+  },
+  {
+    "command": "cm_UserMenu2",
+    "command_id": 702,
+    "description": "Second item",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 422
+  },
+  {
+    "command": "cm_UserMenu3",
+    "command_id": 703,
+    "description": "Third item",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 423
+  },
+  {
+    "command": "cm_UserMenu4",
+    "command_id": 704,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 424
+  },
+  {
+    "command": "cm_UserMenu5",
+    "command_id": 705,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 425
+  },
+  {
+    "command": "cm_UserMenu6",
+    "command_id": 706,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 426
+  },
+  {
+    "command": "cm_UserMenu7",
+    "command_id": 707,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 427
+  },
+  {
+    "command": "cm_UserMenu8",
+    "command_id": 708,
+    "description": "You can add more",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 428
+  },
+  {
+    "command": "cm_UserMenu9",
+    "command_id": 709,
+    "description": "custom user menu ids",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 429
+  },
+  {
+    "command": "cm_UserMenu10",
+    "command_id": 710,
+    "description": "in totalcmd.inc!",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "User",
+    "parameterized": false,
+    "source_line": 430
+  },
+  {
+    "command": "cm_OpenNewTab",
+    "command_id": 3001,
+    "description": "Open new tab",
+    "icon_index": 83,
+    "icon_resource_id": 84,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 433
+  },
+  {
+    "command": "cm_OpenNewTabBg",
+    "command_id": 3002,
+    "description": "Open new tab in background",
+    "icon_index": 83,
+    "icon_resource_id": 84,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 434
+  },
+  {
+    "command": "cm_OpenNewTabOther",
+    "command_id": 3027,
+    "description": "Open new tab (other window)",
+    "icon_index": 83,
+    "icon_resource_id": 84,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 435
+  },
+  {
+    "command": "cm_OpenNewTabBgOther",
+    "command_id": 3028,
+    "description": "Open new tab in background (other window)",
+    "icon_index": 83,
+    "icon_resource_id": 84,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 436
+  },
+  {
+    "command": "cm_OpenDirInNewTab",
+    "command_id": 3003,
+    "description": "Open dir under cursor in tab",
+    "icon_index": 83,
+    "icon_resource_id": 84,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 437
+  },
+  {
+    "command": "cm_OpenDirInNewTabOther",
+    "command_id": 3004,
+    "description": "Open dir under cursor (other window)",
+    "icon_index": 83,
+    "icon_resource_id": 84,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 438
+  },
+  {
+    "command": "cm_SwitchToNextTab",
+    "command_id": 3005,
+    "description": "Switch to next Tab (as Ctrl+Tab)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 439
+  },
+  {
+    "command": "cm_SwitchToPreviousTab",
+    "command_id": 3006,
+    "description": "Switch to previous Tab (Ctrl+Shift+Tab)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 440
+  },
+  {
+    "command": "cm_MoveTabLeft",
+    "command_id": 3015,
+    "description": "Move current tab to the left",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 441
+  },
+  {
+    "command": "cm_MoveTabRight",
+    "command_id": 3016,
+    "description": "Move current tab to the right",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 442
+  },
+  {
+    "command": "cm_CloseCurrentTab",
+    "command_id": 3007,
+    "description": "Close tab",
+    "icon_index": 84,
+    "icon_resource_id": 85,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 443
+  },
+  {
+    "command": "cm_CloseAllTabs",
+    "command_id": 3008,
+    "description": "Close all",
+    "icon_index": 85,
+    "icon_resource_id": 86,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 444
+  },
+  {
+    "command": "cm_CloseDuplicateTabs",
+    "command_id": 3017,
+    "description": "Close duplicate tabs",
+    "icon_index": 85,
+    "icon_resource_id": 86,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 445
+  },
+  {
+    "command": "cm_DirTabsShowMenu",
+    "command_id": 3009,
+    "description": "Show tab menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 446
+  },
+  {
+    "command": "cm_RenameTab",
+    "command_id": 3024,
+    "description": "Rename current tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 447
+  },
+  {
+    "command": "cm_ToggleLockCurrentTab",
+    "command_id": 3010,
+    "description": "Turn on/off tab locking",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 448
+  },
+  {
+    "command": "cm_ToggleLockDcaCurrentTab",
+    "command_id": 3012,
+    "description": "Same but with dir changes allowed",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 449
+  },
+  {
+    "command": "cm_SetTabOptionNormal",
+    "command_id": 3029,
+    "description": "Turn off tab locking",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 450
+  },
+  {
+    "command": "cm_SetTabOptionPathLocked",
+    "command_id": 3030,
+    "description": "Turn on tab locking",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 451
+  },
+  {
+    "command": "cm_SetTabOptionPathResets",
+    "command_id": 3031,
+    "description": "Turn on tab locking with dir changes allowed",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 452
+  },
+  {
+    "command": "cm_SetAllTabsOptionNormal",
+    "command_id": 3032,
+    "description": "Turn off tab locking for all tabs",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 453
+  },
+  {
+    "command": "cm_SetAllTabsOptionPathLocked",
+    "command_id": 3033,
+    "description": "Turn on tab locking for all tabs",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 454
+  },
+  {
+    "command": "cm_SetAllTabsOptionPathResets",
+    "command_id": 3034,
+    "description": "Turn on tab locking with dir changes allowed for all tabs",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 455
+  },
+  {
+    "command": "cm_ExchangeWithTabs",
+    "command_id": 535,
+    "description": "Swap all Tabs",
+    "icon_index": 37,
+    "icon_resource_id": 38,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 456
+  },
+  {
+    "command": "cm_GoToLockedDir",
+    "command_id": 3011,
+    "description": "Go to the base dir of locked tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 457
+  },
+  {
+    "command": "cm_SrcTabsList",
+    "command_id": 5515,
+    "description": "Source: Show list of all open tabs",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 458
+  },
+  {
+    "command": "cm_TrgTabsList",
+    "command_id": 5516,
+    "description": "Target: Show list of all open tabs",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 459
+  },
+  {
+    "command": "cm_LeftTabsList",
+    "command_id": 5517,
+    "description": "Left: Show list of all open tabs",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 460
+  },
+  {
+    "command": "cm_RightTabsList",
+    "command_id": 5518,
+    "description": "Right: Show list of all open tabs",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 461
+  },
+  {
+    "command": "cm_SrcActivateTab1",
+    "command_id": 5001,
+    "description": "Activate first tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 462
+  },
+  {
+    "command": "cm_SrcActivateTab2",
+    "command_id": 5002,
+    "description": "Activate second tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 463
+  },
+  {
+    "command": "cm_SrcActivateTab3",
+    "command_id": 5003,
+    "description": "(Source window)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 464
+  },
+  {
+    "command": "cm_SrcActivateTab4",
+    "command_id": 5004,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 465
+  },
+  {
+    "command": "cm_SrcActivateTab5",
+    "command_id": 5005,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 466
+  },
+  {
+    "command": "cm_SrcActivateTab6",
+    "command_id": 5006,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 467
+  },
+  {
+    "command": "cm_SrcActivateTab7",
+    "command_id": 5007,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 468
+  },
+  {
+    "command": "cm_SrcActivateTab8",
+    "command_id": 5008,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 469
+  },
+  {
+    "command": "cm_SrcActivateTab9",
+    "command_id": 5009,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 470
+  },
+  {
+    "command": "cm_SrcActivateTab10",
+    "command_id": 5010,
+    "description": "(up to 99 items)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 471
+  },
+  {
+    "command": "cm_TrgActivateTab1",
+    "command_id": 5101,
+    "description": "Activate first tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 472
+  },
+  {
+    "command": "cm_TrgActivateTab2",
+    "command_id": 5102,
+    "description": "Activate second tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 473
+  },
+  {
+    "command": "cm_TrgActivateTab3",
+    "command_id": 5103,
+    "description": "(Target window)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 474
+  },
+  {
+    "command": "cm_TrgActivateTab4",
+    "command_id": 5104,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 475
+  },
+  {
+    "command": "cm_TrgActivateTab5",
+    "command_id": 5105,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 476
+  },
+  {
+    "command": "cm_TrgActivateTab6",
+    "command_id": 5106,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 477
+  },
+  {
+    "command": "cm_TrgActivateTab7",
+    "command_id": 5107,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 478
+  },
+  {
+    "command": "cm_TrgActivateTab8",
+    "command_id": 5108,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 479
+  },
+  {
+    "command": "cm_TrgActivateTab9",
+    "command_id": 5109,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 480
+  },
+  {
+    "command": "cm_TrgActivateTab10",
+    "command_id": 5110,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 481
+  },
+  {
+    "command": "cm_LeftActivateTab1",
+    "command_id": 5201,
+    "description": "Activate first tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 482
+  },
+  {
+    "command": "cm_LeftActivateTab2",
+    "command_id": 5202,
+    "description": "Activate second tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 483
+  },
+  {
+    "command": "cm_LeftActivateTab3",
+    "command_id": 5203,
+    "description": "(Left window)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 484
+  },
+  {
+    "command": "cm_LeftActivateTab4",
+    "command_id": 5204,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 485
+  },
+  {
+    "command": "cm_LeftActivateTab5",
+    "command_id": 5205,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 486
+  },
+  {
+    "command": "cm_LeftActivateTab6",
+    "command_id": 5206,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 487
+  },
+  {
+    "command": "cm_LeftActivateTab7",
+    "command_id": 5207,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 488
+  },
+  {
+    "command": "cm_LeftActivateTab8",
+    "command_id": 5208,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 489
+  },
+  {
+    "command": "cm_LeftActivateTab9",
+    "command_id": 5209,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 490
+  },
+  {
+    "command": "cm_LeftActivateTab10",
+    "command_id": 5210,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 491
+  },
+  {
+    "command": "cm_RightActivateTab1",
+    "command_id": 5301,
+    "description": "Activate first tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 492
+  },
+  {
+    "command": "cm_RightActivateTab2",
+    "command_id": 5302,
+    "description": "Activate second tab",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 493
+  },
+  {
+    "command": "cm_RightActivateTab3",
+    "command_id": 5303,
+    "description": "(Right window)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 494
+  },
+  {
+    "command": "cm_RightActivateTab4",
+    "command_id": 5304,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 495
+  },
+  {
+    "command": "cm_RightActivateTab5",
+    "command_id": 5305,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 496
+  },
+  {
+    "command": "cm_RightActivateTab6",
+    "command_id": 5306,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 497
+  },
+  {
+    "command": "cm_RightActivateTab7",
+    "command_id": 5307,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 498
+  },
+  {
+    "command": "cm_RightActivateTab8",
+    "command_id": 5308,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 499
+  },
+  {
+    "command": "cm_RightActivateTab9",
+    "command_id": 5309,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 500
+  },
+  {
+    "command": "cm_RightActivateTab10",
+    "command_id": 5310,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Tabs",
+    "parameterized": false,
+    "source_line": 501
+  },
+  {
+    "command": "cm_SrcSortByCol1",
+    "command_id": 6001,
+    "description": "Sort by first column",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 504
+  },
+  {
+    "command": "cm_SrcSortByCol2",
+    "command_id": 6002,
+    "description": "Sort by second column",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 505
+  },
+  {
+    "command": "cm_SrcSortByCol3",
+    "command_id": 6003,
+    "description": "(source window)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 506
+  },
+  {
+    "command": "cm_SrcSortByCol4",
+    "command_id": 6004,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 507
+  },
+  {
+    "command": "cm_SrcSortByCol5",
+    "command_id": 6005,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 508
+  },
+  {
+    "command": "cm_SrcSortByCol6",
+    "command_id": 6006,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 509
+  },
+  {
+    "command": "cm_SrcSortByCol7",
+    "command_id": 6007,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 510
+  },
+  {
+    "command": "cm_SrcSortByCol8",
+    "command_id": 6008,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 511
+  },
+  {
+    "command": "cm_SrcSortByCol9",
+    "command_id": 6009,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 512
+  },
+  {
+    "command": "cm_SrcSortByCol10",
+    "command_id": 6010,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 513
+  },
+  {
+    "command": "cm_SrcSortByCol99",
+    "command_id": 6099,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 514
+  },
+  {
+    "command": "cm_TrgSortByCol1",
+    "command_id": 6101,
+    "description": "Sort by first column",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 516
+  },
+  {
+    "command": "cm_TrgSortByCol2",
+    "command_id": 6102,
+    "description": "Sort by second column",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 517
+  },
+  {
+    "command": "cm_TrgSortByCol3",
+    "command_id": 6103,
+    "description": "(target window)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 518
+  },
+  {
+    "command": "cm_TrgSortByCol4",
+    "command_id": 6104,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 519
+  },
+  {
+    "command": "cm_TrgSortByCol5",
+    "command_id": 6105,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 520
+  },
+  {
+    "command": "cm_TrgSortByCol6",
+    "command_id": 6106,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 521
+  },
+  {
+    "command": "cm_TrgSortByCol7",
+    "command_id": 6107,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 522
+  },
+  {
+    "command": "cm_TrgSortByCol8",
+    "command_id": 6108,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 523
+  },
+  {
+    "command": "cm_TrgSortByCol9",
+    "command_id": 6109,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 524
+  },
+  {
+    "command": "cm_TrgSortByCol10",
+    "command_id": 6110,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 525
+  },
+  {
+    "command": "cm_TrgSortByCol99",
+    "command_id": 6199,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 526
+  },
+  {
+    "command": "cm_LeftSortByCol1",
+    "command_id": 6201,
+    "description": "Sort by first column",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 528
+  },
+  {
+    "command": "cm_LeftSortByCol2",
+    "command_id": 6202,
+    "description": "Sort by second column",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 529
+  },
+  {
+    "command": "cm_LeftSortByCol3",
+    "command_id": 6203,
+    "description": "(left window)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 530
+  },
+  {
+    "command": "cm_LeftSortByCol4",
+    "command_id": 6204,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 531
+  },
+  {
+    "command": "cm_LeftSortByCol5",
+    "command_id": 6205,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 532
+  },
+  {
+    "command": "cm_LeftSortByCol6",
+    "command_id": 6206,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 533
+  },
+  {
+    "command": "cm_LeftSortByCol7",
+    "command_id": 6207,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 534
+  },
+  {
+    "command": "cm_LeftSortByCol8",
+    "command_id": 6208,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 535
+  },
+  {
+    "command": "cm_LeftSortByCol9",
+    "command_id": 6209,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 536
+  },
+  {
+    "command": "cm_LeftSortByCol10",
+    "command_id": 6210,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 537
+  },
+  {
+    "command": "cm_LeftSortByCol99",
+    "command_id": 6299,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 538
+  },
+  {
+    "command": "cm_RightSortByCol1",
+    "command_id": 6301,
+    "description": "Sort by first column",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 540
+  },
+  {
+    "command": "cm_RightSortByCol2",
+    "command_id": 6302,
+    "description": "Sort by second column",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 541
+  },
+  {
+    "command": "cm_RightSortByCol3",
+    "command_id": 6303,
+    "description": "(right window)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 542
+  },
+  {
+    "command": "cm_RightSortByCol4",
+    "command_id": 6304,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 543
+  },
+  {
+    "command": "cm_RightSortByCol5",
+    "command_id": 6305,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 544
+  },
+  {
+    "command": "cm_RightSortByCol6",
+    "command_id": 6306,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 545
+  },
+  {
+    "command": "cm_RightSortByCol7",
+    "command_id": 6307,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 546
+  },
+  {
+    "command": "cm_RightSortByCol8",
+    "command_id": 6308,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 547
+  },
+  {
+    "command": "cm_RightSortByCol9",
+    "command_id": 6309,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 548
+  },
+  {
+    "command": "cm_RightSortByCol10",
+    "command_id": 6310,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 549
+  },
+  {
+    "command": "cm_RightSortByCol99",
+    "command_id": 6399,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Sorting",
+    "parameterized": false,
+    "source_line": 550
+  },
+  {
+    "command": "cm_SrcCustomView1",
+    "command_id": 271,
+    "description": "Source: Custom columns 1",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 553
+  },
+  {
+    "command": "cm_SrcCustomView2",
+    "command_id": 272,
+    "description": "(user defined columns)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 554
+  },
+  {
+    "command": "cm_SrcCustomView3",
+    "command_id": 273,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 555
+  },
+  {
+    "command": "cm_SrcCustomView4",
+    "command_id": 274,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 556
+  },
+  {
+    "command": "cm_SrcCustomView5",
+    "command_id": 275,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 557
+  },
+  {
+    "command": "cm_SrcCustomView6",
+    "command_id": 276,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 558
+  },
+  {
+    "command": "cm_SrcCustomView7",
+    "command_id": 277,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 559
+  },
+  {
+    "command": "cm_SrcCustomView8",
+    "command_id": 278,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 560
+  },
+  {
+    "command": "cm_SrcCustomView9",
+    "command_id": 279,
+    "description": "etc. until 299",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 561
+  },
+  {
+    "command": "cm_TrgCustomView1",
+    "command_id": 421,
+    "description": "Target: Custom columns 1",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 562
+  },
+  {
+    "command": "cm_TrgCustomView2",
+    "command_id": 422,
+    "description": "(user defined columns)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 563
+  },
+  {
+    "command": "cm_TrgCustomView3",
+    "command_id": 423,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 564
+  },
+  {
+    "command": "cm_TrgCustomView4",
+    "command_id": 424,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 565
+  },
+  {
+    "command": "cm_TrgCustomView5",
+    "command_id": 425,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 566
+  },
+  {
+    "command": "cm_TrgCustomView6",
+    "command_id": 426,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 567
+  },
+  {
+    "command": "cm_TrgCustomView7",
+    "command_id": 427,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 568
+  },
+  {
+    "command": "cm_TrgCustomView8",
+    "command_id": 428,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 569
+  },
+  {
+    "command": "cm_TrgCustomView9",
+    "command_id": 429,
+    "description": "etc. until 449",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 570
+  },
+  {
+    "command": "cm_LeftCustomView1",
+    "command_id": 71,
+    "description": "Left: Custom columns 1",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 571
+  },
+  {
+    "command": "cm_LeftCustomView2",
+    "command_id": 72,
+    "description": "(user defined columns)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 572
+  },
+  {
+    "command": "cm_LeftCustomView3",
+    "command_id": 73,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 573
+  },
+  {
+    "command": "cm_LeftCustomView4",
+    "command_id": 74,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 574
+  },
+  {
+    "command": "cm_LeftCustomView5",
+    "command_id": 75,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 575
+  },
+  {
+    "command": "cm_LeftCustomView6",
+    "command_id": 76,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 576
+  },
+  {
+    "command": "cm_LeftCustomView7",
+    "command_id": 77,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 577
+  },
+  {
+    "command": "cm_LeftCustomView8",
+    "command_id": 78,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 578
+  },
+  {
+    "command": "cm_LeftCustomView9",
+    "command_id": 79,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 579
+  },
+  {
+    "command": "cm_RightCustomView1",
+    "command_id": 171,
+    "description": "Right: Custom columns 1",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 580
+  },
+  {
+    "command": "cm_RightCustomView2",
+    "command_id": 172,
+    "description": "(user defined columns)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 581
+  },
+  {
+    "command": "cm_RightCustomView3",
+    "command_id": 173,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 582
+  },
+  {
+    "command": "cm_RightCustomView4",
+    "command_id": 174,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 583
+  },
+  {
+    "command": "cm_RightCustomView5",
+    "command_id": 175,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 584
+  },
+  {
+    "command": "cm_RightCustomView6",
+    "command_id": 176,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 585
+  },
+  {
+    "command": "cm_RightCustomView7",
+    "command_id": 177,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 586
+  },
+  {
+    "command": "cm_RightCustomView8",
+    "command_id": 178,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 587
+  },
+  {
+    "command": "cm_RightCustomView9",
+    "command_id": 179,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 588
+  },
+  {
+    "command": "cm_SrcNextCustomView",
+    "command_id": 5501,
+    "description": "Source: Next custom view",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 589
+  },
+  {
+    "command": "cm_SrcPrevCustomView",
+    "command_id": 5502,
+    "description": "Source: Previous custom view",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 590
+  },
+  {
+    "command": "cm_TrgNextCustomView",
+    "command_id": 5503,
+    "description": "Target: Next custom view",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 591
+  },
+  {
+    "command": "cm_TrgPrevCustomView",
+    "command_id": 5504,
+    "description": "Target: Previous custom view",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 592
+  },
+  {
+    "command": "cm_LeftNextCustomView",
+    "command_id": 5505,
+    "description": "Left: Next custom view",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 593
+  },
+  {
+    "command": "cm_LeftPrevCustomView",
+    "command_id": 5506,
+    "description": "Left: Previous custom view",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 594
+  },
+  {
+    "command": "cm_RightNextCustomView",
+    "command_id": 5507,
+    "description": "Right: Next custom view",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 595
+  },
+  {
+    "command": "cm_RightPrevCustomView",
+    "command_id": 5508,
+    "description": "Right: Previous custom view",
+    "icon_index": 52,
+    "icon_resource_id": 53,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 596
+  },
+  {
+    "command": "cm_LoadAllOnDemandFields",
+    "command_id": 5512,
+    "description": "Load on demand fields for all files",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 597
+  },
+  {
+    "command": "cm_LoadSelOnDemandFields",
+    "command_id": 5513,
+    "description": "Load on demand fields for selected files",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 598
+  },
+  {
+    "command": "cm_ContentStopLoadFields",
+    "command_id": 5514,
+    "description": "Stop loading on demand fields",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 599
+  },
+  {
+    "command": "cm_LeftSwitchToThisCustomView",
+    "command_id": 5510,
+    "description": "For scripting, lparam=view",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 600
+  },
+  {
+    "command": "cm_RightSwitchToThisCustomView",
+    "command_id": 5511,
+    "description": "For scripting, lparam=view",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Custom Column Views",
+    "parameterized": false,
+    "source_line": 601
+  },
+  {
+    "command": "cm_ToggleAutoViewModeSwitch",
+    "command_id": 2947,
+    "description": "Turn automatic view mode switching on/off",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 604
+  },
+  {
+    "command": "cm_SrcViewMode0",
+    "command_id": 8500,
+    "description": "Source: Default view mode (no colors or icons)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 605
+  },
+  {
+    "command": "cm_SrcViewMode1",
+    "command_id": 8501,
+    "description": "Source: View mode 1",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 606
+  },
+  {
+    "command": "cm_SrcViewMode2",
+    "command_id": 8502,
+    "description": "(e.g. for tab and background colors)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 607
+  },
+  {
+    "command": "cm_SrcViewMode3",
+    "command_id": 8503,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 608
+  },
+  {
+    "command": "cm_SrcViewMode4",
+    "command_id": 8504,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 609
+  },
+  {
+    "command": "cm_SrcViewMode5",
+    "command_id": 8505,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 610
+  },
+  {
+    "command": "cm_SrcViewMode6",
+    "command_id": 8506,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 611
+  },
+  {
+    "command": "cm_SrcViewMode7",
+    "command_id": 8507,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 612
+  },
+  {
+    "command": "cm_SrcViewMode8",
+    "command_id": 8508,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 613
+  },
+  {
+    "command": "cm_SrcViewMode9",
+    "command_id": 8509,
+    "description": "etc. until 8749",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 614
+  },
+  {
+    "command": "cm_TrgViewMode0",
+    "command_id": 8750,
+    "description": "Target: Default view mode (no colors or icons)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 615
+  },
+  {
+    "command": "cm_TrgViewMode1",
+    "command_id": 8751,
+    "description": "Target: View mode 1",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 616
+  },
+  {
+    "command": "cm_TrgViewMode2",
+    "command_id": 8752,
+    "description": "(e.g. for tab and background colors)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 617
+  },
+  {
+    "command": "cm_TrgViewMode3",
+    "command_id": 8753,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 618
+  },
+  {
+    "command": "cm_TrgViewMode4",
+    "command_id": 8754,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 619
+  },
+  {
+    "command": "cm_TrgViewMode5",
+    "command_id": 8755,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 620
+  },
+  {
+    "command": "cm_TrgViewMode6",
+    "command_id": 8756,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 621
+  },
+  {
+    "command": "cm_TrgViewMode7",
+    "command_id": 8757,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 622
+  },
+  {
+    "command": "cm_TrgViewMode8",
+    "command_id": 8758,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 623
+  },
+  {
+    "command": "cm_TrgViewMode9",
+    "command_id": 8759,
+    "description": "etc. until 8999",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 624
+  },
+  {
+    "command": "cm_LeftViewMode0",
+    "command_id": 8000,
+    "description": "Left: Default view mode (no colors or icons)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 625
+  },
+  {
+    "command": "cm_LeftViewMode1",
+    "command_id": 8001,
+    "description": "Left: View mode 1",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 626
+  },
+  {
+    "command": "cm_LeftViewMode2",
+    "command_id": 8002,
+    "description": "(e.g. for tab and background colors)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 627
+  },
+  {
+    "command": "cm_LeftViewMode3",
+    "command_id": 8003,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 628
+  },
+  {
+    "command": "cm_LeftViewMode4",
+    "command_id": 8004,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 629
+  },
+  {
+    "command": "cm_LeftViewMode5",
+    "command_id": 8005,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 630
+  },
+  {
+    "command": "cm_LeftViewMode6",
+    "command_id": 8006,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 631
+  },
+  {
+    "command": "cm_LeftViewMode7",
+    "command_id": 8007,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 632
+  },
+  {
+    "command": "cm_LeftViewMode8",
+    "command_id": 8008,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 633
+  },
+  {
+    "command": "cm_LeftViewMode9",
+    "command_id": 8009,
+    "description": "etc. until 8249",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 634
+  },
+  {
+    "command": "cm_RightViewMode0",
+    "command_id": 8250,
+    "description": "Right: Default view mode (no colors or icons)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 635
+  },
+  {
+    "command": "cm_RightViewMode1",
+    "command_id": 8251,
+    "description": "Right: View mode 1",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 636
+  },
+  {
+    "command": "cm_RightViewMode2",
+    "command_id": 8252,
+    "description": "(e.g. for tab and background colors)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 637
+  },
+  {
+    "command": "cm_RightViewMode3",
+    "command_id": 8253,
+    "description": "etc.",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 638
+  },
+  {
+    "command": "cm_RightViewMode4",
+    "command_id": 8254,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 639
+  },
+  {
+    "command": "cm_RightViewMode5",
+    "command_id": 8255,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 640
+  },
+  {
+    "command": "cm_RightViewMode6",
+    "command_id": 8256,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 641
+  },
+  {
+    "command": "cm_RightViewMode7",
+    "command_id": 8257,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 642
+  },
+  {
+    "command": "cm_RightViewMode8",
+    "command_id": 8258,
+    "description": "",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 643
+  },
+  {
+    "command": "cm_RightViewMode9",
+    "command_id": 8259,
+    "description": "etc. until 8499",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "View Modes",
+    "parameterized": false,
+    "source_line": 644
+  },
+  {
+    "command": "CD <directory>",
+    "command_id": -2,
+    "description": "Switch to the given directory",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 648
+  },
+  {
+    "command": "OPENTABS <filename>",
+    "command_id": -3,
+    "description": "Open tabs from saved .tab file (supports modifiers L and R)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 649
+  },
+  {
+    "command": "APPENDTABS <filename>",
+    "command_id": -4,
+    "description": "Append tabs to existing tabs (supports modifiers L and R)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 650
+  },
+  {
+    "command": "FTPOPEN <conf. ftp server>",
+    "command_id": -5,
+    "description": "Open stored ftp connection",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 651
+  },
+  {
+    "command": "SYNCOPEN <sync operation>",
+    "command_id": -6,
+    "description": "Open stored sync operation",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 652
+  },
+  {
+    "command": "LOADSEARCH <stored search>",
+    "command_id": -7,
+    "description": "Open stored search operation",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 653
+  },
+  {
+    "command": "OPENBAR <filename>",
+    "command_id": -8,
+    "description": "Load button bar from file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 654
+  },
+  {
+    "command": "MULTIRENAME <operation name>",
+    "command_id": -9,
+    "description": "Open stored multi-rename operation",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 655
+  },
+  {
+    "command": "OPENCUSTOMVIEW <view name>",
+    "command_id": -10,
+    "description": "Switch to custom columns view (supports modifiers L, R, S, T and B)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 656
+  },
+  {
+    "command": "SELECTFILES <*.ext *.ex2>",
+    "command_id": -11,
+    "description": "Select files of specified types (supports modifiers D, B, U, L, R, T and S)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 657
+  },
+  {
+    "command": "CM_WAIT <time>",
+    "command_id": -12,
+    "description": "Wait x milliseconds",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 658
+  },
+  {
+    "command": "SAVETABS <filename>",
+    "command_id": -13,
+    "description": "Save tabs to .tab file, active side",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 659
+  },
+  {
+    "command": "SAVETABSL <filename>",
+    "command_id": -14,
+    "description": "Save tabs to .tab file, left side",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 660
+  },
+  {
+    "command": "SAVETABSR <filename>",
+    "command_id": -15,
+    "description": "Save tabs to .tab file, right side",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 661
+  },
+  {
+    "command": "SAVETABS2 <filename>",
+    "command_id": -16,
+    "description": "Save tabs to .tab file, both sides (active=first)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 662
+  },
+  {
+    "command": "SAVETABS2L <filename>",
+    "command_id": -17,
+    "description": "Save tabs to .tab file, both sides (left=first)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 663
+  },
+  {
+    "command": "SAVETABS2R <filename>",
+    "command_id": -18,
+    "description": "Save tabs to .tab file, both sides (right=first)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 664
+  },
+  {
+    "command": "OPENLANGUAGEFILE <wcmd_xyz.lng>",
+    "command_id": -19,
+    "description": "Open specific LNG/MNU file pair from 'language' subdir",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 665
+  },
+  {
+    "command": "OPENBAR1 <filename>",
+    "command_id": -20,
+    "description": "Load main button bar from file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 666
+  },
+  {
+    "command": "OPENBAR2 <filename>",
+    "command_id": -21,
+    "description": "Load vertical button bar from file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 667
+  },
+  {
+    "command": "SAVESELECTION <filename>",
+    "command_id": -22,
+    "description": "Save selection to file (supports modifiers A and W)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 668
+  },
+  {
+    "command": "SAVEDETAILS <filename>",
+    "command_id": -23,
+    "description": "Save selection with all details to file (supports modifiers A, W and H)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 669
+  },
+  {
+    "command": "LOADSELECTION <filename>",
+    "command_id": -24,
+    "description": "Load selection from file",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 670
+  },
+  {
+    "command": "LOADLIST <filename>",
+    "command_id": -25,
+    "description": "Load complete list (like search result) from file (supports modifier 0 = no error dialogs)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 671
+  },
+  {
+    "command": "ZIPFROMLIST <archive name> <filelist>",
+    "command_id": -26,
+    "description": "Pack files from list (supports parameters -m, -o, -os, -on, -c0..-c3 and -0..-9)",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 672
+  },
+  {
+    "command": "OPENATTRIBUTES <parameters>",
+    "command_id": -27,
+    "description": "Change Attributes dialog: +f (subfolders), +a/-a +r/-r +h/-h +s/-s +L/+L2 +c +dDate +tTime Plugin_settings",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 673
+  },
+  {
+    "command": "OPENBARMENU <filename>",
+    "command_id": -28,
+    "description": "Open button bar file as dropdown menu",
+    "icon_index": null,
+    "icon_resource_id": null,
+    "section": "Commands with Parameters",
+    "parameterized": true,
+    "source_line": 674
+  }
+]

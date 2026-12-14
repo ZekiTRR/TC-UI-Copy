@@ -1,0 +1,132 @@
+sequence,menu_id,hmenu_id,parent_index,parent_path,path,text,shortcut,flags,is_separator,icon_index,icon_resource_id,icon_source,direct_icon_index,fallback_icon_index,fallback_matched_by,fallback_commands
+0,1,1,-1,,Files,Files,,None,0,,,,,,,
+1,2,2,0,Files,Files > Change Attributes...,Change Attributes...,,None,0,33,34,menu_icons.inc,33,33,description,cm_SetAttrib
+2,3,3,0,Files,Files > Pack...,Pack...,Alt+F5,None,0,30,31,menu_icons.inc,30,,,
+3,4,4,0,Files,Files > Unpack Specific Files...,Unpack Specific Files...,Alt+F9,None,0,31,32,menu_icons.inc,31,,,
+4,5,5,0,Files,Files > Test Archive(s),Test Archive(s),Alt+Shift+F9,None,0,60,61,menu_icons.inc,60,,,
+5,6,6,0,Files,Files > Compare By Content...,Compare By Content...,,None,0,49,50,menu_icons.inc,49,,,
+6,7,7,0,Files,Files > Associate With...,Associate With...,,None,0,,,,,,,
+7,8,8,0,Files,Files > Internal Associations (Total Commander Only)...,Internal Associations (Total Commander Only)...,,None,0,,,,,,,
+8,9,9,0,Files,Files > Properties...,Properties...,Alt+Enter,None,0,,,,,,command_name,cm_Properties
+9,10,10,0,Files,Files > Calculate Occupied Space...,Calculate Occupied Space...,Ctrl+L,None,0,,,,,,,
+10,11,11,0,Files,Files > Multi-Rename Tool...,Multi-Rename Tool...,Ctrl+M,None,0,46,47,menu_icons.inc,46,,,
+11,12,12,0,Files,Files > Edit Comment...,Edit Comment...,Ctrl+Z,None,0,,,,,,command_name,cm_EditComment
+12,13,13,0,Files,Files > Print,Print,,None,0,,,,,,,
+13,14,14,12,Files > Print,Files > Print > File list...,File list...,,None,0,,,,,,,
+14,15,15,12,Files > Print,Files > Print > File list with subdirs...,File list with subdirs...,,None,0,,,,,,,
+15,16,16,12,Files > Print,Files > Print > File contents,File contents,Ctrl+F9,None,0,,,,,,,
+16,0,17,0,Files,Files > <separator>,,,SEP,1,,,separator,,,,
+17,18,18,0,Files,Files > Split File...,Split File...,,None,0,68,69,menu_icons.inc,68,,,
+18,19,19,0,Files,Files > Combine Files...,Combine Files...,,None,0,69,70,menu_icons.inc,69,,,
+19,20,20,0,Files,"Files > Encode File  (MIME,UUE,XXE)...","Encode File  (MIME,UUE,XXE)...",,None,0,66,67,menu_icons.inc,66,,,
+20,21,21,0,Files,"Files > Decode File  (MIME,UUE,XXE,BinHex)...","Decode File  (MIME,UUE,XXE,BinHex)...",,None,0,67,68,menu_icons.inc,67,,,
+21,22,22,0,Files,"Files > Create Checksum File(s) (CRC32, MD5, SHA1)...","Create Checksum File(s) (CRC32, MD5, SHA1)...",,None,0,,,,,,,
+22,23,23,0,Files,Files > Verify Checksums (from checksum files),Verify Checksums (from checksum files),,None,0,61,62,menu_icons.inc,61,,,
+23,0,24,0,Files,Files > <separator>,,,SEP,1,,,separator,,,,
+24,25,25,0,Files,Files > Quit,Quit,Alt+F4,None,0,,,,,,,
+25,26,26,-1,,Mark,Mark,,None,0,,,,,,,
+26,27,27,25,Mark,Mark > Select Group...,Select Group...,Num +,None,0,39,40,wcmicons_fallback:description,,39,description,cm_SpreadSelection
+27,28,28,25,Mark,Mark > Unselect Group...,Unselect Group...,Num -,None,0,40,41,wcmicons_fallback:description,,40,description,cm_ShrinkSelection
+28,29,29,25,Mark,Mark > Select All,Select All,Ctrl Num +,None,0,44,45,wcmicons_fallback:command_name,,44,command_name,cm_SelectAll
+29,30,30,25,Mark,Mark > Unselect All,Unselect All,Ctrl Num -,None,0,,,,,,,
+30,31,31,25,Mark,Mark > Invert Selection,Invert Selection,Num *,None,0,11,12,wcmicons_fallback:description,,11,description,cm_ExchangeSelection
+31,64,64,25,Mark,Mark > Select All With Same Extension,Select All With Same Extension,Alt Num +,None,0,,,,,,,
+32,0,32,25,Mark,Mark > <separator>,,,SEP,1,,,separator,,,,
+33,33,33,25,Mark,Mark > Save Selection,Save Selection,,None,0,43,44,wcmicons_fallback:command_name,,43,command_name,cm_SaveSelection
+34,34,34,25,Mark,Mark > Restore Selection,Restore Selection,Num /,None,0,42,43,wcmicons_fallback:command_name,,42,command_name,cm_RestoreSelection
+35,35,35,25,Mark,Mark > Save Selection To File,Save Selection To File,,None,0,,,,,,command_name,cm_SaveSelectionToFile
+36,36,36,25,Mark,Mark > Load Selection From File,Load Selection From File,,None,0,,,,,,command_name,cm_LoadSelectionFromFile
+37,0,37,25,Mark,Mark > <separator>,,,SEP,1,,,separator,,,,
+38,38,38,25,Mark,Mark > Copy Selected Names To Clipboard,Copy Selected Names To Clipboard,,None,0,,,,,,,
+39,39,39,25,Mark,Mark > Copy Names With Path To Clipboard,Copy Names With Path To Clipboard,,None,0,,,,,,,
+40,40,40,25,Mark,Mark > Copy To Clipboard With All Details,Copy To Clipboard With All Details,,None,0,,,,,,,
+41,41,41,25,Mark,Mark > Copy To Clipboard With Path+Details,Copy To Clipboard With Path+Details,,None,0,,,,,,,
+42,0,42,25,Mark,Mark > <separator>,,,SEP,1,,,separator,,,,
+43,43,43,25,Mark,Mark > Compare Directories,Compare Directories,Shift+F2,None,0,,,,,,,
+44,44,44,25,Mark,"Mark > Mark Newer, Hide Same Files","Mark Newer, Hide Same Files",,None,0,,,,,,,
+45,45,45,-1,,Commands,Commands,,None,0,,,,,,,
+46,46,46,45,Commands,Commands > CD Tree...,CD Tree...,Alt+F10,None,0,1,2,menu_icons.inc,1,1,command_name,cm_CDtree
+47,47,47,45,Commands,Commands > Search...,Search...,Alt+F7,None,0,47,48,menu_icons.inc,47,,,
+48,48,48,45,Commands,Commands > Search in separate Process...,Search in separate Process...,Alt+Shift+F7,None,0,47,48,menu_icons.inc,47,47,description,cm_SearchStandalone
+49,49,49,45,Commands,Commands > Volume Label...,Volume Label...,,None,0,,,,,,description,cm_VolumeId
+50,50,50,45,Commands,Commands > System Information...,System Information...,,None,0,,,,,,description,cm_SysInfo
+51,51,51,45,Commands,Commands > Synchronize Dirs...,Synchronize Dirs...,,None,0,48,49,menu_icons.inc,48,,,
+52,52,52,45,Commands,Commands > Directory Hotlist,Directory Hotlist,Ctrl+D,None,0,,,,,,command_name,cm_DirectoryHotlist
+53,53,53,45,Commands,Commands > Go Back,Go Back,Alt+Left Arrow,None,0,18,19,menu_icons.inc,18,18,description,cm_GoToPreviousDir
+54,0,54,45,Commands,Commands > <separator>,,,SEP,1,,,separator,,,,
+55,55,55,45,Commands,Commands > Open command prompt window,Open command prompt window,,None,0,,,,,,description,cm_ExecuteDOS
+56,0,56,45,Commands,Commands > <separator>,,,SEP,1,,,separator,,,,
+57,57,57,45,Commands,Commands > Branch View (With Subdirs),Branch View (With Subdirs),Ctrl+B,None,0,50,51,menu_icons.inc,50,,,
+58,58,58,45,Commands,Commands > Open Desktop Folder,Open Desktop Folder,,None,0,,,,,,,
+59,59,59,45,Commands,Commands > Background Transfer Manager...,Background Transfer Manager...,,None,0,74,75,menu_icons.inc,74,74,description,cm_OpenTransferManager
+60,0,60,45,Commands,Commands > <separator>,,,SEP,1,,,separator,,,,
+61,61,61,45,Commands,Commands > Source<->Target,Source<->Target,Ctrl+U,None,0,37,38,menu_icons.inc,37,,,
+62,62,62,45,Commands,Commands > Target=Source,Target=Source,,None,0,86,87,menu_icons.inc,86,86,description,cm_MatchSrc
+63,63,63,-1,,Net,Net,,None,0,,,,,,,
+64,65,65,63,Net,Net > Network Connections...,Network Connections...,,None,0,53,54,menu_icons.inc,53,53,description,cm_NetConnect
+65,66,66,63,Net,Net > Disconnect Network Drives...,Disconnect Network Drives...,,None,0,54,55,menu_icons.inc,54,54,description,cm_NetDisconnect
+66,67,67,63,Net,Net > Share Current Directory...,Share Current Directory...,,None,0,,,,,,,
+67,68,68,63,Net,Net > Unshare Directory...,Unshare Directory...,,None,0,,,,,,description,cm_NetUnshareDir
+68,69,69,63,Net,Net > Show Admin Shares,Show Admin Shares,,None,0,,,,,,,
+69,0,70,63,Net,Net > <separator>,,,SEP,1,,,separator,,,,
+70,71,71,63,Net,Net > FTP Connect...,FTP Connect...,Ctrl+F,None,0,16,17,menu_icons.inc,16,16,command_name,cm_FtpConnect
+71,72,72,63,Net,Net > FTP New Connection...,FTP New Connection...,Ctrl+N,None,0,17,18,menu_icons.inc,17,,,
+72,73,73,63,Net,Net > FTP Disconnect,FTP Disconnect,Ctrl+Shift+F,DISABLED,0,,,,,,command_name,cm_FtpDisconnect
+73,74,74,63,Net,Net > FTP Show Hidden Files,FTP Show Hidden Files,,None,0,,,,,,,
+74,75,75,63,Net,Net > FTP Download From List...,FTP Download From List...,,None,0,,,,,,,
+75,76,76,63,Net,Net > PORT Connection To Other PC...,PORT Connection To Other PC...,,None,0,,,,,,,
+76,77,77,-1,,Show,Show,,None,0,,,,,,,
+77,78,78,76,Show,Show > Brief,Brief,Ctrl+F1,RADIOCHECK,0,3,4,menu_icons.inc,3,,,
+78,79,79,76,Show,Show > Full,Full,Ctrl+F2,RADIOCHECK,0,4,5,menu_icons.inc,4,,,
+79,80,80,76,Show,Show > Comments,Comments,Ctrl+Shift+F2,RADIOCHECK,0,21,22,menu_icons.inc,21,,,
+80,81,81,76,Show,Show > Custom Columns Mode,Custom Columns Mode,Shift+F1,RADIOCHECK,0,52,53,menu_icons.inc,52,,,
+81,0,124,80,Show > Custom Columns Mode,Show > Custom Columns Mode > <separator>,,,SEP,1,,,separator,,,,
+82,125,125,80,Show > Custom Columns Mode,Show > Custom Columns Mode > Configure custom columns...,Configure custom columns...,,None,0,,,,,,,
+83,82,82,76,Show,Show > Custom View Modes,Custom View Modes,,None,0,52,53,menu_icons.inc,52,,,
+84,126,126,83,Show > Custom View Modes,Show > Custom View Modes > <default>,<default>,,RADIOCHECK,0,,,,,,,
+85,0,127,83,Show > Custom View Modes,Show > Custom View Modes > <separator>,,,SEP,1,,,separator,,,,
+86,129,129,83,Show > Custom View Modes,Show > Custom View Modes > Configure view modes,Configure view modes,,None,0,,,,,,,
+87,83,83,76,Show,Show > Tree,Tree,Ctrl+F8,RADIOCHECK,0,2,3,menu_icons.inc,2,,,
+88,84,84,76,Show,Show > Separate Tree,Separate Tree,Ctrl+Shift+F8,RADIOCHECK,0,,,,,,,
+89,85,85,88,Show > Separate Tree,Show > Separate Tree > 0 (None),0 (None),,RADIOCHECK,0,,,,,,,
+90,86,86,88,Show > Separate Tree,Show > Separate Tree > 1 (One For Both Panels),1 (One For Both Panels),,RADIOCHECK,0,,,,,,,
+91,87,87,88,Show > Separate Tree,"Show > Separate Tree > 2 (Two, One For Each Panel)","2 (Two, One For Each Panel)",,RADIOCHECK,0,,,,,,,
+92,88,88,76,Show,Show > Thumbnail View,Thumbnail View,Ctrl+Shift+F1,RADIOCHECK,0,26,27,menu_icons.inc,26,26,description,cm_SrcThumbs;cm_LeftThumbs;cm_RightThumbs
+93,89,89,76,Show,Show > Quick View Panel,Quick View Panel,Ctrl+Q,None,0,22,23,menu_icons.inc,22,22,description,cm_SrcQuickView;cm_LeftQuickView;cm_RightQuickView
+94,90,90,76,Show,Show > Vertical Arrangement,Vertical Arrangement,,None,0,23,24,menu_icons.inc,23,,,
+95,91,91,76,Show,Show > New Folder Tab,New Folder Tab,Ctrl+T,None,0,83,84,menu_icons.inc,83,,,
+96,0,92,76,Show,Show > <separator>,,,SEP,1,,,separator,,,,
+97,93,93,76,Show,Show > All Files,All Files,Ctrl+F10,RADIOCHECK,0,13,14,menu_icons.inc,13,13,description,cm_SrcAllFiles;cm_LeftAllFiles;cm_RightAllFiles
+98,94,94,76,Show,Show > Programs,Programs,Ctrl+F11,RADIOCHECK,0,12,13,menu_icons.inc,12,,,
+99,95,95,76,Show,Show > *.*,*.*,,RADIOCHECK,0,24,25,menu_icons.inc,24,,,
+100,128,128,76,Show,Show > Custom...,Custom...,Ctrl+F12,None,0,25,26,menu_icons.inc,25,,,
+101,96,96,76,Show,Show > Only Selected Files,Only Selected Files,,None,0,73,74,menu_icons.inc,73,,,
+102,0,97,76,Show,Show > <separator>,,,SEP,1,,,separator,,,,
+103,98,98,76,Show,Show > Name,Name,Ctrl+F3,RADIOCHECK,0,5,6,menu_icons.inc,5,,,
+104,99,99,76,Show,Show > Extension,Extension,Ctrl+F4,RADIOCHECK,0,6,7,menu_icons.inc,6,,,
+105,100,100,76,Show,Show > Time,Time,Ctrl+F5,RADIOCHECK,0,7,8,menu_icons.inc,7,,,
+106,101,101,76,Show,Show > Size,Size,Ctrl+F6,RADIOCHECK,0,8,9,menu_icons.inc,8,,,
+107,102,102,76,Show,Show > Unsorted,Unsorted,Ctrl+F7,RADIOCHECK,0,9,10,menu_icons.inc,9,9,description,cm_SrcUnsorted;cm_LeftUnsorted;cm_RightUnsorted
+108,0,103,76,Show,Show > <separator>,,,SEP,1,,,separator,,,,
+109,104,104,76,Show,Show > Reversed Order,Reversed Order,,None,0,10,11,menu_icons.inc,10,10,description,cm_SrcNegOrder;cm_LeftNegOrder;cm_RightNegOrder
+110,0,105,76,Show,Show > <separator>,,,SEP,1,,,separator,,,,
+111,106,106,76,Show,Show > Reread Source,Reread Source,Ctrl+R,None,0,0,1,menu_icons.inc,0,0,command_name,cm_RereadSource
+112,107,107,-1,,Configuration,Configuration,,None,0,,,,,,,
+113,108,108,112,Configuration,Configuration > Options...,Options...,,None,0,34,35,menu_icons.inc,34,,,
+114,109,109,112,Configuration,Configuration > Button Bar...,Button Bar...,,None,0,14,15,menu_icons.inc,14,14,description,cm_ButtonConfig
+115,110,110,112,Configuration,Configuration > Button Bar 2 (Vertical)...,Button Bar 2 (Vertical)...,,None,0,14,15,menu_icons.inc,14,14,description,cm_ButtonConfig2
+116,111,111,112,Configuration,Configuration > Change Settings Files Directly,Change Settings Files Directly,,None,0,28,29,menu_icons.inc,28,,,
+117,112,112,112,Configuration,Configuration > Dark<->Normal,Dark<->Normal,,None,0,,,,,,,
+118,113,113,112,Configuration,Configuration > Save Position,Save Position,,None,0,,,,,,description,cm_ConfigSavePos
+119,114,114,112,Configuration,Configuration > Save Settings,Save Settings,,None,0,,,,,,,
+120,115,115,-1,,Start,Start,,None,0,,,,,,,
+121,130,130,120,Start,Start > Change Start Menu...,Change Start Menu...,,None,0,34,35,menu_icons.inc,34,34,command_name,cm_ChangeStartMenu
+122,131,131,120,Start,Start > Change Main Menu...,Change Main Menu...,,None,0,,,,,,,
+123,116,116,-1,,Help,Help,,RIGHTJUSTIFY,0,,,,,,,
+124,117,117,123,Help,Help > Index,Index,F1,None,0,55,56,menu_icons.inc,55,,,
+125,118,118,123,Help,Help > Keyboard,Keyboard,,None,0,55,56,menu_icons.inc,55,55,command_name,cm_Keyboard
+126,119,119,123,Help,Help > Registration Info,Registration Info,,None,0,55,56,menu_icons.inc,55,55,description,cm_Register
+127,120,120,123,Help,Help > Visit Totalcmd's Website,Visit Totalcmd's Website,,None,0,,,,,,,
+128,121,121,123,Help,Help > Check for updates now,Check for updates now,,None,0,,,,,,,
+129,0,122,123,Help,Help > <separator>,,,SEP,1,,,separator,,,,
+130,123,123,123,Help,Help > About Total Commander...,About Total Commander...,,None,0,,,,,,,
